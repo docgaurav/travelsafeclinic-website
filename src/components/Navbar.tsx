@@ -55,14 +55,16 @@ export function Navbar() {
       <header className="border-b border-amber-200/50 bg-[#fdfbf7]/95 backdrop-blur-md sticky top-8 z-40 shadow-xs">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 py-3.5 flex items-center justify-between">
           <Link to="/" className="flex items-center gap-3 group">
-            <div className="w-10 h-10 rounded-lg bg-teal-700 flex items-center justify-center text-white">
-              <Globe2 className="w-5 h-5" />
-            </div>
+            <img 
+              src="/images/dr-gaurav-gupta-mark.svg" 
+              alt="Dr. Gaurav Gupta emblem" 
+              className="w-10 h-10 rounded-lg border border-amber-200/60 shadow-2xs" 
+            />
             <div>
               <div className="font-bold text-lg text-slate-900 tracking-tight flex items-center gap-1.5">
                 TravelSafe <span className="text-teal-800 font-semibold text-[10px] tracking-wider px-1.5 py-0.5 rounded border border-teal-200 bg-teal-50">CLINIC</span>
               </div>
-              <div className="text-[11px] text-slate-500">Charak Clinics, Mohali • Travel & Adult Medicine</div>
+              <div className="text-[11px] text-slate-500">By Dr. Gaurav Gupta • Charak Clinics, Mohali</div>
             </div>
           </Link>
 

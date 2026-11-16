@@ -191,10 +191,10 @@ export function HomePage() {
                 <button
                   type="button"
                   onClick={() => sendWhatsApp("Hello TravelSafe Clinic, I am a grandparent/senior planning travel abroad to visit family and would like to book a pre-travel consultation.")}
-                  className="w-full py-2.5 rounded-lg bg-teal-50 hover:bg-teal-100 text-teal-900 font-semibold text-xs border border-teal-200 transition-colors flex items-center justify-center gap-1.5 cursor-pointer"
+                  className="w-full py-2.5 px-3 rounded-lg bg-teal-800 hover:bg-teal-900 text-white font-semibold text-sm transition-colors flex items-center justify-center gap-2 cursor-pointer shadow-xs"
                 >
-                  <span>Book Senior Travel Review</span>
-                  <ArrowRight className="w-3.5 h-3.5" />
+                  <span>Senior Travel Review</span>
+                  <ArrowRight className="w-4 h-4 shrink-0" />
                 </button>
               </div>
             </div>
@@ -237,10 +237,10 @@ export function HomePage() {
                 </div>
                 <Link
                   to="/university-immunization-form"
-                  className="w-full py-2.5 rounded-lg bg-teal-700 hover:bg-teal-800 text-white font-semibold text-xs transition-colors flex items-center justify-center gap-1.5 shadow-xs"
+                  className="w-full py-2.5 px-3 rounded-lg bg-teal-800 hover:bg-teal-900 text-white font-semibold text-sm transition-colors flex items-center justify-center gap-2 shadow-xs"
                 >
-                  <span>Student Immunization Guide</span>
-                  <ArrowRight className="w-3.5 h-3.5" />
+                  <span>Student Vaccine Guide</span>
+                  <ArrowRight className="w-4 h-4 shrink-0" />
                 </Link>
               </div>
             </div>
@@ -283,10 +283,10 @@ export function HomePage() {
                 </div>
                 <a
                   href="#calculator"
-                  className="w-full py-2.5 rounded-lg bg-slate-100 hover:bg-slate-200 text-slate-800 font-semibold text-xs border border-slate-200 transition-colors flex items-center justify-center gap-1.5"
+                  className="w-full py-2.5 px-3 rounded-lg bg-teal-800 hover:bg-teal-900 text-white font-semibold text-sm transition-colors flex items-center justify-center gap-2 shadow-xs"
                 >
-                  <Sliders className="w-3.5 h-3.5" />
-                  <span>Check Destination Timeline</span>
+                  <span>Calculate Travel Timeline</span>
+                  <ArrowRight className="w-4 h-4 shrink-0" />
                 </a>
               </div>
             </div>

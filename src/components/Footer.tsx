@@ -26,7 +26,7 @@ export function Footer() {
             <div>Doctor: <strong className="text-slate-100">Dr. Gaurav Gupta, DCH, DNB</strong></div>
             <div>Council: <strong className="text-slate-100">Punjab Medical Council (PMC)</strong></div>
             <div>Registration No: <strong className="text-emerald-400">{DOCTOR_REG_NO}</strong></div>
-            <div>Certifications: <strong className="text-slate-100">CTH® (ISTM), FIAP</strong></div>
+            <div>Certifications: <strong className="text-slate-100">CTH® (ISTM) • Member, Indian Academy of Pediatrics (IAP)</strong></div>
           </div>
         </div>
 
@@ -86,9 +86,6 @@ export function Footer() {
             <div className="flex items-center gap-2">
               <Mail className="w-4 h-4 text-teal-400 shrink-0" />
               <span>Inquiries: <strong className="text-slate-200">{CLINIC_EMAIL}</strong></span>
-            </div>
-            <div className="pt-2 text-sm text-amber-300 font-medium">
-              Teleconsultation available on request
             </div>
           </div>
         </div>

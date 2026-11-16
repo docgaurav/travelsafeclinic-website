@@ -113,7 +113,7 @@ export function AboutDoctorPage() {
             <ul className="text-xs text-slate-300 space-y-2">
               <li className="flex items-start gap-2">
                 <CheckCircle2 className="w-3.5 h-3.5 text-teal-400 shrink-0 mt-0.5" />
-                <span>Fellow of the Indian Academy of Pediatrics (FIAP).</span>
+                <span>Member of the Indian Academy of Pediatrics (IAP).</span>
               </li>
               <li className="flex items-start gap-2">
                 <CheckCircle2 className="w-3.5 h-3.5 text-teal-400 shrink-0 mt-0.5" />
