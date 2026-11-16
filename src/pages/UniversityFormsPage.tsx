@@ -3,12 +3,12 @@ import {
   GraduationCap, CheckCircle2, AlertTriangle, FileCheck, Clock, 
   ShieldCheck, ArrowRight, BookOpen, ExternalLink, MessageCircle
 } from "lucide-react";
-import { CLINIC_WHATSAPP, VIDEO_CONSULT_FEE, DOCTOR_REG_NO } from "../components/Navbar";
+import { CLINIC_WHATSAPP, DOCTOR_REG_NO } from "../components/Navbar";
 import { BookingSection } from "../components/BookingSection";
 
 export function UniversityFormsPage() {
   const sendWhatsApp = () => {
-    const text = `Hello TravelSafe Clinic team, I have university immunization clearance forms (USA/UK/Canada) that require Dr. Gaurav Gupta's review, IGRA/titer testing, and official physician signature. Please guide me with an appointment (${VIDEO_CONSULT_FEE}).`;
+    const text = `Hello TravelSafe Clinic team, I have university immunization clearance forms (USA/UK/Canada) that require Dr. Gaurav Gupta's review, IGRA/titer testing, and official physician signature. Please guide me with an appointment.`;
     window.open(`https://wa.me/${CLINIC_WHATSAPP}?text=${encodeURIComponent(text)}`, "_blank");
   };
 
@@ -151,13 +151,13 @@ export function UniversityFormsPage() {
 
           <div className="pt-4 border-t border-white/10 flex flex-col sm:flex-row items-center justify-between gap-4">
             <div className="text-xs text-slate-300">
-              Physician Consultation Fee: <strong className="text-white">{VIDEO_CONSULT_FEE}</strong>
+              Physician Consultation: <strong className="text-white">Teleconsultation available</strong>
             </div>
             <button
               onClick={sendWhatsApp}
-              className="px-6 py-3 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-bold text-xs transition-colors flex items-center gap-2 shadow"
+              className="px-6 py-3 rounded-lg bg-emerald-600 hover:bg-emerald-700 text-white font-semibold text-xs transition-colors flex items-center gap-2 shadow-xs cursor-pointer"
             >
-              <MessageCircle className="w-4 h-4 fill-slate-950" />
+              <MessageCircle className="w-4 h-4 fill-white" />
               <span>Send University Form on WhatsApp</span>
             </button>
           </div>

@@ -3,12 +3,12 @@ import {
   ShieldAlert, CheckCircle2, Clock, MapPin, Award, 
   ExternalLink, MessageCircle, FileText, AlertCircle, BookOpen, ShieldCheck 
 } from "lucide-react";
-import { CLINIC_WHATSAPP, VIDEO_CONSULT_FEE, DOCTOR_REG_NO } from "../components/Navbar";
+import { CLINIC_WHATSAPP, DOCTOR_REG_NO } from "../components/Navbar";
 import { BookingSection } from "../components/BookingSection";
 
 export function YellowFeverPage() {
   const sendWhatsApp = () => {
-    const text = `Hello TravelSafe Clinic team, I am traveling to a Yellow Fever endemic country (Africa/South America) and need Dr. Gaurav Gupta's pre-travel consultation (${VIDEO_CONSULT_FEE}), malaria prophylaxis, and guidance regarding the Civil Hospital Mohali YF card.`;
+    const text = `Hello TravelSafe Clinic team, I am traveling to a Yellow Fever endemic country (Africa/South America) and need Dr. Gaurav Gupta's pre-travel consultation, malaria prophylaxis, and guidance regarding the Civil Hospital Mohali YF card.`;
     window.open(`https://wa.me/${CLINIC_WHATSAPP}?text=${encodeURIComponent(text)}`, "_blank");
   };
 
@@ -141,12 +141,12 @@ export function YellowFeverPage() {
             </div>
 
             <div className="pt-4 border-t border-white/10 flex items-center justify-between">
-              <span className="text-xs text-slate-400">Pre-Travel Review: <strong className="text-white">{VIDEO_CONSULT_FEE}</strong></span>
+              <span className="text-xs text-slate-400">Pre-Travel Review: <strong className="text-white">Teleconsultation available</strong></span>
               <button
                 onClick={sendWhatsApp}
-                className="px-5 py-3 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-bold text-xs transition-colors flex items-center gap-2 shadow"
+                className="px-5 py-2.5 rounded-lg bg-emerald-600 hover:bg-emerald-700 text-white font-semibold text-xs transition-colors flex items-center gap-2 shadow-xs cursor-pointer"
               >
-                <MessageCircle className="w-4 h-4 fill-slate-950" />
+                <MessageCircle className="w-4 h-4 fill-white" />
                 <span>WhatsApp Staff</span>
               </button>
             </div>

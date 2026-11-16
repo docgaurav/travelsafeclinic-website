@@ -8,14 +8,14 @@ import {
 import { Calculator } from "../components/Calculator";
 import { ClinicGallery } from "../components/ClinicGallery";
 import { BookingSection } from "../components/BookingSection";
-import { CLINIC_WHATSAPP, VIDEO_CONSULT_FEE, DOCTOR_REG_NO } from "../components/Navbar";
+import { CLINIC_WHATSAPP, DOCTOR_REG_NO } from "../components/Navbar";
 
 export function HomePage() {
   const [adultMatrixTab, setAdultMatrixTab] = useState<"shingrix" | "pcv20" | "tdap" | "gardasil">("shingrix");
   const [openFaq, setOpenFaq] = useState<number | null>(0);
 
   const sendWhatsApp = (customMsg?: string) => {
-    const text = customMsg || `Hello TravelSafe Clinic team, I would like to book a Video Consultation (${VIDEO_CONSULT_FEE}) with Dr. Gaurav Gupta. Please share available appointment slots.`;
+    const text = customMsg || `Hello TravelSafe Clinic team, I would like to inquire about a teleconsultation / clinic appointment with Dr. Gaurav Gupta. Please share available appointment slots.`;
     window.open(`https://wa.me/${CLINIC_WHATSAPP}?text=${encodeURIComponent(text)}`, "_blank");
   };
 
@@ -23,7 +23,7 @@ export function HomePage() {
     <div className="space-y-0 overflow-x-hidden">
       
       {/* 1. Warm, Reassuring Clinical Hero */}
-      <section className="bg-slate-50/50 pt-10 pb-16 md:pt-16 md:pb-24 border-b border-slate-200">
+      <section className="bg-[#faf6ee] pt-10 pb-16 md:pt-16 md:pb-24 border-b border-amber-200/50">
         <div className="max-w-7xl mx-auto px-4 sm:px-6">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
             
@@ -48,7 +48,7 @@ export function HomePage() {
                   href="#booking"
                   className="px-5 py-3 rounded-lg bg-teal-700 hover:bg-teal-800 text-white font-semibold text-xs sm:text-sm shadow-xs transition-colors flex items-center gap-2"
                 >
-                  <span>Book Consultation ({VIDEO_CONSULT_FEE})</span>
+                  <span>Book Consultation</span>
                   <ArrowRight className="w-4 h-4" />
                 </a>
 
@@ -73,8 +73,8 @@ export function HomePage() {
                   <div className="text-xs text-slate-600 font-medium">Cold-chain holdover</div>
                 </div>
                 <div className="bg-white p-3.5 rounded-lg border border-slate-200">
-                  <div className="text-lg font-bold text-slate-900">{VIDEO_CONSULT_FEE}</div>
-                  <div className="text-xs text-slate-600 font-medium">Video Consultation</div>
+                  <div className="text-lg font-bold text-slate-900">Available</div>
+                  <div className="text-xs text-slate-600 font-medium">Teleconsultation</div>
                 </div>
                 <div className="bg-white p-3.5 rounded-lg border border-slate-200">
                   <div className="text-lg font-bold text-slate-900">CTH®</div>
@@ -90,9 +90,9 @@ export function HomePage() {
                   <img 
                     src="/images/clinic/clinic-front.webp" 
                     alt="Charak Clinics & TravelSafe Clinic in Phase 3B2, Mohali" 
-                    className="w-full h-full object-cover"
+                    className="w-full h-full object-cover object-top"
                   />
-                  <div className="absolute top-4 left-4 px-3 py-1 rounded-full bg-white/95 text-teal-800 font-bold text-xs shadow-sm border border-teal-100">
+                  <div className="absolute top-4 left-4 px-2.5 py-1 rounded bg-white/95 text-teal-900 font-semibold text-xs shadow-xs border border-slate-200">
                     Charak Clinics • Mohali
                   </div>
                 </div>
@@ -137,12 +137,12 @@ export function HomePage() {
       </section>
 
       {/* 2. Who We Help: 3 Clear Patient Personas */}
-      <section className="py-20 md:py-28 bg-slate-50 relative">
+      <section className="py-20 md:py-28 bg-[#fbf8f3] border-b border-amber-200/40 relative">
         <div className="max-w-7xl mx-auto px-4 sm:px-6">
           
           <div className="text-center max-w-2xl mx-auto space-y-2 mb-14">
-            <span className="text-xs font-bold tracking-widest text-teal-700 uppercase">Tailored Clinical Care</span>
-            <h2 className="text-3xl sm:text-4xl font-extrabold text-slate-900 tracking-tight">
+            <span className="text-xs font-bold tracking-widest text-teal-800 uppercase">Tailored Clinical Care</span>
+            <h2 className="text-3xl sm:text-4xl font-bold text-slate-900 tracking-tight">
               Who Visits TravelSafe Clinic?
             </h2>
             <p className="text-slate-600 text-sm sm:text-base">
@@ -416,10 +416,10 @@ export function HomePage() {
                 )}
 
                 <div className="pt-3 border-t border-slate-200 flex flex-wrap items-center justify-between gap-2">
-                  <span className="text-xs text-slate-600">Video Consultation: <strong className="text-slate-900">{VIDEO_CONSULT_FEE}</strong></span>
+                  <span className="text-sm text-slate-700 font-medium">Teleconsultation available on request</span>
                   <Link
                     to="/shingrix-adult-vaccines"
-                    className="text-xs text-amber-700 hover:text-amber-800 font-bold flex items-center gap-1"
+                    className="text-sm text-amber-800 hover:text-amber-900 font-semibold flex items-center gap-1"
                   >
                     <span>Explore All Adult Vaccines</span>
                     <ArrowRight className="w-3.5 h-3.5" />
@@ -436,7 +436,7 @@ export function HomePage() {
       <Calculator />
 
       {/* 5. Official Yellow Fever Protocol (Simple & Helpful) */}
-      <section id="yellow-fever" className="py-16 md:py-24 bg-slate-50 border-t border-slate-200 relative">
+      <section id="yellow-fever" className="py-16 md:py-24 bg-[#fbf8f3] border-t border-amber-200/50 relative">
         <div className="max-w-7xl mx-auto px-4 sm:px-6">
           <div className="text-center max-w-3xl mx-auto space-y-2 mb-10">
             <div className="flex items-center justify-center gap-2 text-xs font-semibold uppercase tracking-wider text-amber-900">
@@ -446,7 +446,7 @@ export function HomePage() {
             <h2 className="text-2xl sm:text-3xl font-bold text-slate-900 tracking-tight">
               Need a Yellow Fever Card in Punjab?
             </h2>
-            <p className="text-slate-600 text-sm">
+            <p className="text-slate-600 text-sm sm:text-base">
               Save time by knowing where official Yellow Cards are issued—and what complementary care we provide right here in Phase 3B2, Mohali.
             </p>
           </div>
@@ -497,11 +497,11 @@ export function HomePage() {
       <BookingSection />
 
       {/* 8. Plain-Language FAQs */}
-      <section className="py-16 md:py-20 bg-white border-t border-slate-200">
+      <section className="py-16 md:py-24 bg-[#faf6ee] border-t border-amber-200/50">
         <div className="max-w-3xl mx-auto px-4 sm:px-6">
           <div className="text-center space-y-2 mb-10">
-            <h3 className="text-2xl font-bold text-slate-900">Common Questions</h3>
-            <p className="text-xs sm:text-sm text-slate-500">Clear answers for families, students, and international travelers.</p>
+            <h3 className="text-2xl sm:text-3xl font-bold text-slate-900">Common Questions</h3>
+            <p className="text-base text-slate-600">Clear answers for families, students, and international travelers.</p>
           </div>
 
           <div className="space-y-3">
@@ -519,23 +519,23 @@ export function HomePage() {
                 a: "Yes. Per WHO and CDC guidelines, most inactivated vaccines (like Hepatitis A, Typhoid, Tdap, and Meningitis ACWY) can be given safely during the same visit in separate arms/sites, saving you extra clinic trips."
               },
               {
-                q: "How does the INR 1,000 Video Teleconsultation work?",
-                a: "Simply share your university forms or travel dates with our staff on WhatsApp. We schedule a dedicated video call with Dr. Gaurav Gupta, who audits your records, orders any needed blood tests locally, and designs your complete vaccination plan."
+                q: "How does a Teleconsultation work?",
+                a: "Simply share your university forms or travel dates with our staff on WhatsApp. We schedule a dedicated consultation with Dr. Gaurav Gupta, who audits your records, orders any needed blood tests locally, and designs your complete vaccination plan."
               }
             ].map((faq, i) => {
               const isOpen = openFaq === i;
               return (
-                <div key={i} className="bg-slate-50 border border-slate-200 rounded-xl overflow-hidden">
+                <div key={i} className="bg-white border border-slate-200 rounded-xl overflow-hidden shadow-2xs">
                   <button
                     type="button"
                     onClick={() => setOpenFaq(isOpen ? null : i)}
-                    className="w-full p-4 text-left flex items-center justify-between text-xs sm:text-sm font-bold text-slate-900 hover:text-teal-700 transition-colors cursor-pointer"
+                    className="w-full p-4 sm:p-5 text-left flex items-center justify-between text-base sm:text-lg font-semibold text-slate-900 hover:text-teal-800 transition-colors cursor-pointer"
                   >
                     <span>{faq.q}</span>
-                    {isOpen ? <ChevronUp className="w-4 h-4 text-teal-600 shrink-0" /> : <ChevronDown className="w-4 h-4 text-slate-400 shrink-0" />}
+                    {isOpen ? <ChevronUp className="w-5 h-5 text-teal-700 shrink-0" /> : <ChevronDown className="w-5 h-5 text-slate-400 shrink-0" />}
                   </button>
                   {isOpen && (
-                    <div className="px-4 pb-4 text-xs sm:text-sm text-slate-600 leading-relaxed border-t border-slate-200 pt-3 bg-white">
+                    <div className="px-4 pb-4 sm:px-5 sm:pb-5 text-sm sm:text-base text-slate-700 leading-relaxed border-t border-slate-200 pt-3.5 bg-slate-50/50">
                       {faq.a}
                     </div>
                   )}

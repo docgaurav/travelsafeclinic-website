@@ -3,11 +3,11 @@ import {
   User, Award, ShieldCheck, BookOpen, GraduationCap, 
   MapPin, Phone, MessageCircle, FileText, CheckCircle2 
 } from "lucide-react";
-import { CLINIC_PHONE, CLINIC_WHATSAPP, CLINIC_EMAIL, VIDEO_CONSULT_FEE, DOCTOR_REG_NO } from "../components/Navbar";
+import { CLINIC_PHONE, CLINIC_WHATSAPP, CLINIC_EMAIL, DOCTOR_REG_NO } from "../components/Navbar";
 
 export function AboutDoctorPage() {
   const sendWhatsApp = () => {
-    const text = `Hello TravelSafe Clinic team, I would like to book a Video Consultation (${VIDEO_CONSULT_FEE}) directly with Dr. Gaurav Gupta. Please share available appointment slots.`;
+    const text = `Hello TravelSafe Clinic team, I would like to inquire about a teleconsultation / clinic appointment with Dr. Gaurav Gupta. Please share available appointment slots.`;
     window.open(`https://wa.me/${CLINIC_WHATSAPP}?text=${encodeURIComponent(text)}`, "_blank");
   };
 
@@ -62,10 +62,10 @@ export function AboutDoctorPage() {
               <div className="pt-2 flex flex-wrap items-center gap-3">
                 <button
                   onClick={sendWhatsApp}
-                  className="px-5 py-2.5 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-bold text-xs transition-colors flex items-center gap-2 shadow"
+                  className="px-5 py-2.5 rounded-lg bg-emerald-600 hover:bg-emerald-700 text-white font-semibold text-xs transition-colors flex items-center gap-2 shadow-xs cursor-pointer"
                 >
-                  <MessageCircle className="w-4 h-4 fill-slate-950" />
-                  <span>Book Video Consult ({VIDEO_CONSULT_FEE})</span>
+                  <MessageCircle className="w-4 h-4 fill-white" />
+                  <span>Book Consultation on WhatsApp</span>
                 </button>
                 <a
                   href={`tel:${CLINIC_PHONE}`}

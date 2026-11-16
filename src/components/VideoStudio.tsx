@@ -3,7 +3,7 @@ import {
   Video, Clock, Play, Pause, Volume2, VolumeX, Maximize2, 
   X, CheckCircle2, MessageCircle 
 } from "lucide-react";
-import { CLINIC_WHATSAPP, VIDEO_CONSULT_FEE } from "./Navbar";
+import { CLINIC_WHATSAPP } from "./Navbar";
 
 export interface VideoEpisode {
   id: string;
@@ -287,7 +287,7 @@ export function VideoStudio() {
 
               <div className="flex flex-wrap items-center justify-between gap-4 pt-2 border-t border-white/10">
                 <div className="text-xs text-slate-400">
-                  Standard Teleconsultation Fee: <strong className="text-white">{VIDEO_CONSULT_FEE}</strong>
+                  Teleconsultation: <strong className="text-white">Available on request</strong>
                 </div>
                 <button
                   type="button"
@@ -411,7 +411,7 @@ export function VideoStudio() {
               </div>
 
               <div className="flex items-center justify-between pt-2">
-                <span className="text-xs text-slate-400">Teleconsultation: <strong className="text-white">{VIDEO_CONSULT_FEE}</strong></span>
+                <span className="text-xs text-slate-400">Teleconsultation: <strong className="text-white">Available on request</strong></span>
               </div>
             </div>
           </div>

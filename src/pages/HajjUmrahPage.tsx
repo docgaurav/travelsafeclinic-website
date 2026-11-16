@@ -3,12 +3,12 @@ import {
   Compass, CheckCircle2, Clock, ShieldCheck, AlertCircle, 
   BookOpen, MessageCircle, FileText 
 } from "lucide-react";
-import { CLINIC_WHATSAPP, VIDEO_CONSULT_FEE, DOCTOR_REG_NO } from "../components/Navbar";
+import { CLINIC_WHATSAPP, DOCTOR_REG_NO } from "../components/Navbar";
 import { BookingSection } from "../components/BookingSection";
 
 export function HajjUmrahPage() {
   const sendWhatsApp = () => {
-    const text = `Hello TravelSafe Clinic team, I am planning for Hajj / Umrah pilgrimage and need Dr. Gaurav Gupta's consultation (${VIDEO_CONSULT_FEE}) and stamped Quadrivalent Meningococcal ACWY vaccination certification.`;
+    const text = `Hello TravelSafe Clinic team, I am planning for Hajj / Umrah pilgrimage and need Dr. Gaurav Gupta's consultation and stamped Quadrivalent Meningococcal ACWY vaccination certification. Please share appointment details.`;
     window.open(`https://wa.me/${CLINIC_WHATSAPP}?text=${encodeURIComponent(text)}`, "_blank");
   };
 

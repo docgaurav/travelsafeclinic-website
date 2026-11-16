@@ -3,12 +3,12 @@ import {
   Mountain, CheckCircle2, AlertTriangle, Activity, Clock, 
   MessageCircle, BookOpen, ShieldCheck, HeartPulse 
 } from "lucide-react";
-import { CLINIC_WHATSAPP, VIDEO_CONSULT_FEE, DOCTOR_REG_NO } from "../components/Navbar";
+import { CLINIC_WHATSAPP, DOCTOR_REG_NO } from "../components/Navbar";
 import { BookingSection } from "../components/BookingSection";
 
 export function AltitudeExpeditionPage() {
   const sendWhatsApp = () => {
-    const text = `Hello TravelSafe Clinic team, I am preparing for a high-altitude expedition (Ladakh/Everest Base Camp/Kilimanjaro) and need Dr. Gaurav Gupta's altitude medical consultation (${VIDEO_CONSULT_FEE}), Diamox prescription, and travel kit.`;
+    const text = `Hello TravelSafe Clinic team, I am preparing for a high-altitude expedition (Ladakh/Everest Base Camp/Kilimanjaro) and need Dr. Gaurav Gupta's altitude medical consultation, Diamox prescription, and travel kit. Please share appointment details.`;
     window.open(`https://wa.me/${CLINIC_WHATSAPP}?text=${encodeURIComponent(text)}`, "_blank");
   };
 
@@ -134,7 +134,7 @@ export function AltitudeExpeditionPage() {
 
           <div className="pt-4 border-t border-white/10 flex flex-col sm:flex-row items-center justify-between gap-4">
             <div className="text-xs text-slate-300">
-              Expedition Medical Consultation: <strong className="text-white">{VIDEO_CONSULT_FEE}</strong>
+              Expedition Medical Consultation: <strong className="text-white">Teleconsultation available</strong>
             </div>
             <button
               onClick={sendWhatsApp}
