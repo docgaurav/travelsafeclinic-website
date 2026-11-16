@@ -92,8 +92,8 @@ export function HomePage() {
                     alt="Charak Clinics & TravelSafe Clinic in Phase 3B2, Mohali" 
                     className="w-full h-full object-cover object-top"
                   />
-                  <div className="absolute top-4 left-4 px-2.5 py-1 rounded bg-white/95 text-teal-900 font-semibold text-xs shadow-xs border border-slate-200">
-                    Charak Clinics • Mohali
+                  <div className="absolute bottom-3 left-3 px-2.5 py-1 rounded bg-white/95 backdrop-blur-xs text-slate-800 font-semibold text-xs shadow-xs border border-slate-200">
+                    Charak Clinics · Phase 3B2, Mohali
                   </div>
                 </div>
 
