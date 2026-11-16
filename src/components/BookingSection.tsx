@@ -19,14 +19,14 @@ export function BookingSection() {
     <section id="booking" className="py-20 md:py-28 bg-slate-50 border-t border-slate-200 relative">
       <div className="max-w-4xl mx-auto px-4 sm:px-6">
         
-        <div className="bg-white border border-slate-200/90 rounded-3xl p-6 sm:p-10 shadow-xl space-y-8">
+        <div className="bg-white border border-slate-200 rounded-2xl p-6 sm:p-10 shadow-sm space-y-8">
           
           <div className="text-center space-y-2">
-            <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-teal-50 text-teal-800 text-xs font-semibold border border-teal-200">
-              <ShieldCheck className="w-4 h-4 text-teal-600" />
+            <div className="flex items-center justify-center gap-1.5 text-xs font-semibold text-teal-800 tracking-wide uppercase">
+              <ShieldCheck className="w-4 h-4 text-teal-700" />
               <span>Direct Physician Scheduling</span>
-            </span>
-            <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
+            </div>
+            <h2 className="text-2xl sm:text-3xl font-bold text-slate-900 tracking-tight">
               Schedule Your Travel Health Consultation
             </h2>
             <p className="text-slate-600 text-xs sm:text-sm max-w-xl mx-auto">
@@ -44,7 +44,7 @@ export function BookingSection() {
                   value={name}
                   onChange={(e) => setName(e.target.value)}
                   placeholder="e.g. Gurpreet Singh / Priya Sharma"
-                  className="w-full bg-slate-50 border border-slate-300 rounded-xl px-4 py-3 text-xs text-slate-900 focus:outline-none focus:border-teal-600 focus:bg-white transition-colors"
+                  className="w-full bg-slate-50 border border-slate-300 rounded-lg px-4 py-3 text-xs text-slate-900 focus:outline-none focus:border-teal-600 focus:bg-white transition-colors"
                 />
               </div>
 
@@ -56,7 +56,7 @@ export function BookingSection() {
                   value={phone}
                   onChange={(e) => setPhone(e.target.value)}
                   placeholder="e.g. +91 98723 00000"
-                  className="w-full bg-slate-50 border border-slate-300 rounded-xl px-4 py-3 text-xs text-slate-900 focus:outline-none focus:border-teal-600 focus:bg-white transition-colors"
+                  className="w-full bg-slate-50 border border-slate-300 rounded-lg px-4 py-3 text-xs text-slate-900 focus:outline-none focus:border-teal-600 focus:bg-white transition-colors"
                 />
               </div>
 
@@ -65,7 +65,7 @@ export function BookingSection() {
                 <select
                   value={category}
                   onChange={(e) => setCategory(e.target.value)}
-                  className="w-full bg-slate-50 border border-slate-300 rounded-xl px-4 py-3 text-xs text-slate-900 focus:outline-none focus:border-teal-600 focus:bg-white transition-colors"
+                  className="w-full bg-slate-50 border border-slate-300 rounded-lg px-4 py-3 text-xs text-slate-900 focus:outline-none focus:border-teal-600 focus:bg-white transition-colors"
                 >
                   <option>Grandparents / Senior Visiting Family Abroad (USA/Canada/UK)</option>
                   <option>Student University Immunization Forms & TB IGRA (USA/Canada/UK)</option>
@@ -82,13 +82,13 @@ export function BookingSection() {
                   type="date" 
                   value={travelDate}
                   onChange={(e) => setTravelDate(e.target.value)}
-                  className="w-full bg-slate-50 border border-slate-300 rounded-xl px-4 py-3 text-xs text-slate-900 focus:outline-none focus:border-teal-600 focus:bg-white transition-colors"
+                  className="w-full bg-slate-50 border border-slate-300 rounded-lg px-4 py-3 text-xs text-slate-900 focus:outline-none focus:border-teal-600 focus:bg-white transition-colors"
                 />
               </div>
             </div>
 
             {/* Reassuring 1-line Privacy & Medical Ethics Note */}
-            <div className="bg-slate-50 border border-slate-200 rounded-xl p-3.5 flex items-center gap-2.5 text-xs text-slate-600">
+            <div className="bg-slate-50 border border-slate-200 rounded-lg p-3.5 flex items-center gap-2.5 text-xs text-slate-600">
               <ShieldCheck className="w-4 h-4 text-teal-600 shrink-0" />
               <span>
                 <strong>Confidential & Protected:</strong> Your medical details are handled in strict compliance with medical confidentiality ethics and the Digital Personal Data Protection (DPDP) Act.
@@ -97,7 +97,7 @@ export function BookingSection() {
 
             <button
               type="submit"
-              className="w-full py-3.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-sm shadow-md transition-all flex items-center justify-center gap-2 cursor-pointer"
+              className="w-full py-3.5 rounded-lg bg-emerald-700 hover:bg-emerald-800 text-white font-semibold text-sm transition-colors flex items-center justify-center gap-2 cursor-pointer"
             >
               <MessageCircle className="w-4 h-4 fill-white" />
               <span>Confirm & Message Staff on WhatsApp</span>
