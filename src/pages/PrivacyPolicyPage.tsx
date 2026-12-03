@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import { ShieldCheck, Mail, MapPin, Lock, FileText, CheckCircle2 } from "lucide-react";
+import { ShieldCheck } from "lucide-react";
 import { CLINIC_EMAIL, CLINIC_PHONE, DOCTOR_REG_NO } from "../components/Navbar";
 
 export function PrivacyPolicyPage() {

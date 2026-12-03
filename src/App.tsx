@@ -34,29 +34,34 @@ function NotFound() {
   );
 }
 
+export function AppShell() {
+  return (
+    <div className="min-h-screen bg-[#fcfdfd] text-slate-800 font-sans selection:bg-teal-500 selection:text-white flex flex-col justify-between">
+      <ScrollToTop />
+      <RouteSeo />
+      <Navbar />
+      <main className="flex-grow">
+        <Routes>
+          <Route path="/" element={<HomePage />} />
+          <Route path="/university-immunization-form" element={<UniversityFormsPage />} />
+          <Route path="/yellow-fever-card-punjab" element={<YellowFeverPage />} />
+          <Route path="/ladakh-ebc-altitude" element={<AltitudeExpeditionPage />} />
+          <Route path="/hajj-umrah-vaccines" element={<HajjUmrahPage />} />
+          <Route path="/shingrix-adult-vaccines" element={<AdultVaccinesPage />} />
+          <Route path="/about-dr-gupta" element={<AboutDoctorPage />} />
+          <Route path="/privacy-policy" element={<PrivacyPolicyPage />} />
+          <Route path="*" element={<NotFound />} />
+        </Routes>
+      </main>
+      <Footer />
+    </div>
+  );
+}
+
 export default function App() {
   return (
     <BrowserRouter>
-      <div className="min-h-screen bg-[#fcfdfd] text-slate-800 font-sans selection:bg-teal-500 selection:text-white flex flex-col justify-between">
-        <ScrollToTop />
-        <RouteSeo />
-        <Navbar />
-        <main className="flex-grow">
-          <Routes>
-            <Route path="/" element={<HomePage />} />
-            <Route path="/university-immunization-form" element={<UniversityFormsPage />} />
-            <Route path="/yellow-fever-card-punjab" element={<YellowFeverPage />} />
-            <Route path="/ladakh-ebc-altitude" element={<AltitudeExpeditionPage />} />
-            <Route path="/hajj-umrah-vaccines" element={<HajjUmrahPage />} />
-            <Route path="/shingrix-adult-vaccines" element={<AdultVaccinesPage />} />
-            <Route path="/about-dr-gupta" element={<AboutDoctorPage />} />
-            <Route path="/privacy-policy" element={<PrivacyPolicyPage />} />
-            {/* Catch-all fallback */}
-            <Route path="*" element={<NotFound />} />
-          </Routes>
-        </main>
-        <Footer />
-      </div>
+      <AppShell />
     </BrowserRouter>
   );
 }

@@ -1,19 +1,19 @@
 import { Link } from "react-router-dom";
-import { 
-  User, Award, ShieldCheck, BookOpen, GraduationCap, 
-  MapPin, Phone, MessageCircle, FileText, CheckCircle2 
+import {
+  Award, ShieldCheck, BookOpen, GraduationCap,
+  Phone, MessageCircle, CheckCircle2
 } from "lucide-react";
-import { CLINIC_PHONE, CLINIC_WHATSAPP, CLINIC_EMAIL, VIDEO_CONSULT_FEE, DOCTOR_REG_NO } from "../components/Navbar";
+import { CLINIC_PHONE, CLINIC_WHATSAPP, DOCTOR_REG_NO } from "../components/Navbar";
 
 export function AboutDoctorPage() {
   const sendWhatsApp = () => {
-    const text = `Hello TravelSafe Clinic team, I would like to book a Video Consultation (${VIDEO_CONSULT_FEE}) directly with Dr. Gaurav Gupta. Please share available appointment slots.`;
+    const text = `Hello TravelSafe Clinic team, I would like to inquire about a teleconsultation / clinic appointment with Dr. Gaurav Gupta. Please share available appointment slots.`;
     window.open(`https://wa.me/${CLINIC_WHATSAPP}?text=${encodeURIComponent(text)}`, "_blank");
   };
 
   return (
     <div className="min-h-screen theme-light">
-      
+
       {/* Breadcrumb Navigation */}
       <div className="bg-[#0a1222] border-b border-white/5 py-3 px-4 sm:px-6">
         <div className="max-w-5xl mx-auto flex items-center gap-2 text-xs text-slate-400">
@@ -24,15 +24,15 @@ export function AboutDoctorPage() {
       </div>
 
       <div className="max-w-5xl mx-auto px-4 sm:px-6 py-12 space-y-12">
-        
+
         {/* Physician Profile Card */}
         <div className="bg-slate-900/90 border border-white/15 rounded-3xl p-6 sm:p-10 shadow-2xl space-y-8">
-          
+
           <div className="grid grid-cols-1 md:grid-cols-12 gap-8 items-center">
             <div className="md:col-span-4 flex justify-center">
               <div className="relative w-48 h-48 sm:w-56 sm:h-56 rounded-2xl overflow-hidden border-2 border-emerald-400/40 shadow-2xl shadow-emerald-500/10">
-                <img 
-                  src="/images/dr-gaurav-gupta.jpg" 
+                <img
+                  src="/images/dr-gaurav-gupta.jpg"
                   alt="Dr. Gaurav Gupta, DCH, DNB, CTH®"
                   className="w-full h-full object-cover"
                 />
@@ -62,10 +62,10 @@ export function AboutDoctorPage() {
               <div className="pt-2 flex flex-wrap items-center gap-3">
                 <button
                   onClick={sendWhatsApp}
-                  className="px-5 py-2.5 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-bold text-xs transition-colors flex items-center gap-2 shadow"
+                  className="px-5 py-2.5 rounded-lg bg-emerald-600 hover:bg-emerald-700 text-white font-semibold text-xs transition-colors flex items-center gap-2 shadow-xs cursor-pointer"
                 >
-                  <MessageCircle className="w-4 h-4 fill-slate-950" />
-                  <span>Book Video Consult ({VIDEO_CONSULT_FEE})</span>
+                  <MessageCircle className="w-4 h-4 fill-white" />
+                  <span>Book Consultation on WhatsApp</span>
                 </button>
                 <a
                   href={`tel:${CLINIC_PHONE}`}
@@ -113,7 +113,7 @@ export function AboutDoctorPage() {
             <ul className="text-xs text-slate-300 space-y-2">
               <li className="flex items-start gap-2">
                 <CheckCircle2 className="w-3.5 h-3.5 text-teal-400 shrink-0 mt-0.5" />
-                <span>Fellow of the Indian Academy of Pediatrics (FIAP).</span>
+                <span>Member of the Indian Academy of Pediatrics (IAP).</span>
               </li>
               <li className="flex items-start gap-2">
                 <CheckCircle2 className="w-3.5 h-3.5 text-teal-400 shrink-0 mt-0.5" />

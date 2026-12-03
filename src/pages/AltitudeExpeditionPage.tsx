@@ -1,20 +1,19 @@
 import { Link } from "react-router-dom";
-import { 
-  Mountain, CheckCircle2, AlertTriangle, Activity, Clock, 
-  MessageCircle, BookOpen, ShieldCheck, HeartPulse 
+import {
+  Mountain, AlertTriangle, Activity, MessageCircle, BookOpen, HeartPulse
 } from "lucide-react";
-import { CLINIC_WHATSAPP, VIDEO_CONSULT_FEE, DOCTOR_REG_NO } from "../components/Navbar";
+import { CLINIC_WHATSAPP, DOCTOR_REG_NO } from "../components/Navbar";
 import { BookingSection } from "../components/BookingSection";
 
 export function AltitudeExpeditionPage() {
   const sendWhatsApp = () => {
-    const text = `Hello TravelSafe Clinic team, I am preparing for a high-altitude expedition (Ladakh/Everest Base Camp/Kilimanjaro) and need Dr. Gaurav Gupta's altitude medical consultation (${VIDEO_CONSULT_FEE}), Diamox prescription, and travel kit.`;
+    const text = `Hello TravelSafe Clinic team, I am preparing for a high-altitude expedition (Ladakh/Everest Base Camp/Kilimanjaro) and need Dr. Gaurav Gupta's altitude medical consultation, Diamox prescription, and travel kit. Please share appointment details.`;
     window.open(`https://wa.me/${CLINIC_WHATSAPP}?text=${encodeURIComponent(text)}`, "_blank");
   };
 
   return (
     <div className="min-h-screen theme-light">
-      
+
       {/* Breadcrumb Navigation */}
       <div className="bg-[#0a1222] border-b border-white/5 py-3 px-4 sm:px-6">
         <div className="max-w-6xl mx-auto flex items-center gap-2 text-xs text-slate-400">
@@ -25,7 +24,7 @@ export function AltitudeExpeditionPage() {
       </div>
 
       <div className="max-w-6xl mx-auto px-4 sm:px-6 py-12 space-y-12">
-        
+
         {/* Header Block */}
         <div className="space-y-4">
           <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-cyan-500/10 border border-cyan-500/30 text-cyan-300 text-xs font-semibold">
@@ -134,7 +133,7 @@ export function AltitudeExpeditionPage() {
 
           <div className="pt-4 border-t border-white/10 flex flex-col sm:flex-row items-center justify-between gap-4">
             <div className="text-xs text-slate-300">
-              Expedition Medical Consultation: <strong className="text-white">{VIDEO_CONSULT_FEE}</strong>
+              Expedition Medical Consultation: <strong className="text-white">Teleconsultation available</strong>
             </div>
             <button
               onClick={sendWhatsApp}

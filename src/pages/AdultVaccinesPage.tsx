@@ -1,14 +1,13 @@
 import { Link } from "react-router-dom";
 import { 
-  BookOpen, CheckCircle2, ShieldCheck, HeartPulse, Syringe, 
-  Award, MessageCircle, ExternalLink 
+  BookOpen
 } from "lucide-react";
-import { CLINIC_WHATSAPP, VIDEO_CONSULT_FEE, DOCTOR_REG_NO } from "../components/Navbar";
+import { CLINIC_WHATSAPP, DOCTOR_REG_NO } from "../components/Navbar";
 import { BookingSection } from "../components/BookingSection";
 
 export function AdultVaccinesPage() {
   const sendWhatsApp = () => {
-    const text = `Hello TravelSafe Clinic team, I am interested in an Adult Vaccine Assessment with Dr. Gaurav Gupta (${VIDEO_CONSULT_FEE}) based on 'The Invisible Shield' book recommendations (Shingrix / PCV20 / Tdap / HPV).`;
+    const text = `Hello TravelSafe Clinic team, I am interested in an Adult Vaccine Assessment with Dr. Gaurav Gupta based on 'The Invisible Shield' book recommendations (Shingrix / PCV20 / Tdap / HPV). Please share appointment details.`;
     window.open(`https://wa.me/${CLINIC_WHATSAPP}?text=${encodeURIComponent(text)}`, "_blank");
   };
 

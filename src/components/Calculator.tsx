@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { Sliders, GraduationCap, Globe2, Mountain, Compass, ShieldCheck, MessageCircle, HeartHandshake } from "lucide-react";
-import { CLINIC_WHATSAPP, VIDEO_CONSULT_FEE } from "./Navbar";
+import { CLINIC_WHATSAPP } from "./Navbar";
 
 export function Calculator() {
   const [calcPersona, setCalcPersona] = useState<string>("Grandparents (USA/Canada/UK)");
@@ -12,15 +12,15 @@ export function Calculator() {
   };
 
   return (
-    <section id="calculator" className="py-20 md:py-28 bg-white relative border-t border-slate-200">
+    <section id="calculator" className="py-20 md:py-28 bg-[#faf6ee] relative border-t border-amber-200/50">
       <div className="max-w-7xl mx-auto px-4 sm:px-6">
         
         <div className="text-center max-w-3xl mx-auto space-y-2 mb-12">
-          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-teal-50 border border-teal-200 text-teal-800 text-xs font-semibold">
-            <Sliders className="w-3.5 h-3.5 text-teal-600" />
+          <div className="flex items-center justify-center gap-2 text-xs font-semibold uppercase tracking-wider text-teal-800">
+            <Sliders className="w-3.5 h-3.5 text-teal-700" />
             <span>Interactive Timeline Planner</span>
           </div>
-          <h2 className="text-3xl sm:text-4xl font-extrabold text-slate-900 tracking-tight">
+          <h2 className="text-3xl sm:text-4xl font-bold text-slate-900 tracking-tight">
             Departure & Vaccine Timeline Calculator
           </h2>
           <p className="text-slate-600 text-sm sm:text-base">
@@ -28,7 +28,7 @@ export function Calculator() {
           </p>
         </div>
 
-        <div className="bg-slate-50 border border-slate-200/90 rounded-3xl p-6 sm:p-10 shadow-lg">
+        <div className="bg-white border border-slate-200 rounded-2xl p-6 sm:p-10 shadow-xs">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10">
             
             {/* Controls Column */}
@@ -160,7 +160,7 @@ export function Calculator() {
                       <div className="absolute -left-6 top-1 w-2.5 h-2.5 rounded-full bg-teal-600 ring-4 ring-white"></div>
                       <div className="text-xs font-bold text-teal-800">Day 0: Medical Consultation</div>
                       <div className="text-xs text-slate-600">
-                        Video or in-person evaluation with Dr. Gaurav Gupta ({VIDEO_CONSULT_FEE}). Reviewing travel itinerary, medications, and ordering any necessary blood titers.
+                        Teleconsultation or in-person evaluation with Dr. Gaurav Gupta. Reviewing travel itinerary, medications, and ordering any necessary blood titers.
                       </div>
                     </div>
 
@@ -229,13 +229,13 @@ export function Calculator() {
 
               {/* Instant WhatsApp Action */}
               <div className="pt-4 border-t border-slate-100 flex flex-col sm:flex-row items-center justify-between gap-3">
-                <div className="text-xs text-slate-600 text-center sm:text-left">
-                  Video Teleconsultation: <strong className="text-slate-900">{VIDEO_CONSULT_FEE}</strong>
+                <div className="text-sm text-slate-700 font-medium text-center sm:text-left">
+                  Teleconsultation available on request
                 </div>
                 <button
                   type="button"
-                  onClick={() => sendWhatsApp(`Hello Dr. Gaurav Gupta's team, I ran the Timeline Calculator for: ${calcPersona}, Time remaining: ${calcWeeks} weeks. I would like to book a consultation (${VIDEO_CONSULT_FEE}) to start this process.`)}
-                  className="w-full sm:w-auto px-6 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-xs transition-colors flex items-center justify-center gap-2 shadow-sm cursor-pointer"
+                  onClick={() => sendWhatsApp(`Hello Dr. Gaurav Gupta's team, I ran the Timeline Calculator for: ${calcPersona}, Time remaining: ${calcWeeks} weeks. I would like to inquire about a consultation / appointment to start this process.`)}
+                  className="w-full sm:w-auto px-6 py-2.5 rounded-lg bg-emerald-700 hover:bg-emerald-800 text-white font-semibold text-xs sm:text-sm transition-colors flex items-center justify-center gap-2 shadow-xs cursor-pointer"
                 >
                   <MessageCircle className="w-4 h-4 fill-white" />
                   <span>Message on WhatsApp</span>

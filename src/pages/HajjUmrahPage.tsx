@@ -1,20 +1,14 @@
 import { Link } from "react-router-dom";
-import { 
-  Compass, CheckCircle2, Clock, ShieldCheck, AlertCircle, 
-  BookOpen, MessageCircle, FileText 
+import {
+  Compass, ShieldCheck, AlertCircle, BookOpen, FileText
 } from "lucide-react";
-import { CLINIC_WHATSAPP, VIDEO_CONSULT_FEE, DOCTOR_REG_NO } from "../components/Navbar";
+import { DOCTOR_REG_NO } from "../components/Navbar";
 import { BookingSection } from "../components/BookingSection";
 
 export function HajjUmrahPage() {
-  const sendWhatsApp = () => {
-    const text = `Hello TravelSafe Clinic team, I am planning for Hajj / Umrah pilgrimage and need Dr. Gaurav Gupta's consultation (${VIDEO_CONSULT_FEE}) and stamped Quadrivalent Meningococcal ACWY vaccination certification.`;
-    window.open(`https://wa.me/${CLINIC_WHATSAPP}?text=${encodeURIComponent(text)}`, "_blank");
-  };
-
   return (
     <div className="min-h-screen theme-light">
-      
+
       {/* Breadcrumb Navigation */}
       <div className="bg-[#0a1222] border-b border-white/5 py-3 px-4 sm:px-6">
         <div className="max-w-6xl mx-auto flex items-center gap-2 text-xs text-slate-400">
@@ -25,7 +19,7 @@ export function HajjUmrahPage() {
       </div>
 
       <div className="max-w-6xl mx-auto px-4 sm:px-6 py-12 space-y-12">
-        
+
         {/* Header Block */}
         <div className="space-y-4">
           <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-500/10 border border-emerald-500/30 text-emerald-300 text-xs font-semibold">

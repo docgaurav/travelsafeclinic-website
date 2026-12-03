@@ -15,7 +15,8 @@ const swap = (html, re, replacement) => {
 };
 
 for (const r of routes) {
-  const url = origin + r.path;
+  const canonicalPath = r.path === "/" ? "/" : `${r.path}/`;
+  const url = origin + canonicalPath;
   let html = base;
   html = swap(html, /<title>[\s\S]*?<\/title>/, `<title>${esc(r.title)}</title>`);
   html = swap(html, /<meta name="description" content="[^"]*"/, `<meta name="description" content="${esc(r.description)}"`);
@@ -23,6 +24,18 @@ for (const r of routes) {
   html = swap(html, /<meta property="og:url" content="[^"]*"/, `<meta property="og:url" content="${url}"`);
   html = swap(html, /<meta property="og:title" content="[^"]*"/, `<meta property="og:title" content="${esc(r.title)}"`);
   html = swap(html, /<meta property="og:description" content="[^"]*"/, `<meta property="og:description" content="${esc(r.description)}"`);
+  if (r.path !== "/") {
+    const breadcrumb = {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      itemListElement: [
+        { "@type": "ListItem", position: 1, name: "Home", item: `${origin}/` },
+        { "@type": "ListItem", position: 2, name: r.name, item: url },
+      ],
+    };
+    const script = `<script id="route-breadcrumb" type="application/ld+json">${JSON.stringify(breadcrumb).replace(/</g, "\\u003c")}</script>`;
+    html = html.replace("</head>", `${script}\n  </head>`);
+  }
   if (r.path === "/") {
     writeFileSync(join(dist, "index.html"), html);
   } else {
@@ -32,11 +45,12 @@ for (const r of routes) {
   }
 }
 
-const today = new Date().toISOString().slice(0, 10);
 const urls = routes
   .map(
-    (r) =>
-      `  <url>\n    <loc>${origin}${r.path}</loc>\n    <lastmod>${today}</lastmod>\n    <priority>${r.path === "/" ? "1.0" : "0.8"}</priority>\n  </url>`
+    (r) => {
+      const canonicalPath = r.path === "/" ? "/" : `${r.path}/`;
+      return `  <url>\n    <loc>${origin}${canonicalPath}</loc>\n    <priority>${r.path === "/" ? "1.0" : "0.8"}</priority>\n  </url>`;
+    }
   )
   .join("\n");
 writeFileSync(

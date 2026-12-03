@@ -1,0 +1,86 @@
+# TravelSafe Clinic — Mohali & Chandigarh Tricity
+
+> Specialized Travel Medicine & University Immunization Clearance led by Dr. Gaurav Gupta, DCH, DNB (Pediatrics), CTH® (ISTM), Punjab Medical Council Reg: PMC 39465. Operating from Charak Clinics, SCF 30, Phase 3B2, Mohali, Punjab 160059.
+
+## Overview
+TravelSafe Clinic is the dedicated travel medicine and study-abroad immunization division of Charak Clinics, Mohali. We provide evidence-based pre-travel health consultations, destination-specific vaccines, university health form clearance, and altitude/pilgrimage medicine.
+
+**Clinical Lead**: Dr. Gaurav Gupta — Consultant Pediatrician, Travel Medicine Specialist (CTH® ISTM), IAP ACVIP Member, Author of *Invisible Shield*.
+
+**Location**: SCF 30, Ground Floor, Phase 3B-2, Sector 60, SAS Nagar (Mohali), Punjab 160059, India.
+
+**Contact**: +91-8010777722 (Call) | +91-9653010203 (WhatsApp) | Video Consult: INR 1,000
+
+---
+
+## Core Clinical Services & Pages
+
+### 1. University Immunization Form Clearance (USA, Canada, UK, Australia, Europe)
+- **URL**: https://travelsafeclinic.in/university-immunization-form
+- **Description**: Complete medical clearance for international university admission. Verification, catch-up vaccines, antibody titers, QuantiFERON-TB Gold IGRA testing, and official physician signature + clinic stamp on university health forms.
+- **Key Vaccines**: Meningococcal ACWY (MenQuadfi/Nimenrix), Meningococcal B (Bexsero/Trumenba), MMR, Varicella, Tdap, Hepatitis B, Hepatitis A, Typhoid Conjugate.
+- **TB Screening**: QuantiFERON-TB Gold Plus (IGRA) — unaffected by BCG, no false positives, accepted without chest X-ray.
+- **Timeline**: Start 6–8 weeks before university departure.
+
+### 2. Yellow Fever Vaccination Guidance (Punjab)
+- **URL**: https://travelsafeclinic.in/yellow-fever-card-punjab
+- **Description**: Official advisory on Yellow Fever requirements for travel to Africa, South America. The MoHFW directory lists AIMS-Civil Hospital, Mohali, and AIIMS Bathinda as the two Punjab centres; verify current details in the official directory.
+- **Services**: Risk assessment, exemption letters, International Certificate of Vaccination guidance.
+
+### 3. High Altitude & Trekking Medicine (Ladakh, EBC, Diamox)
+- **URL**: https://travelsafeclinic.in/ladakh-ebc-altitude
+- **Description**: Acute Mountain Sickness (AMS) prevention, Diamox (acetazolamide) protocols, HAPE/HACE recognition, pre-acclimatization planning for Ladakh, Everest Base Camp, Kilimanjaro, high-altitude treks.
+
+### 4. Hajj & Umrah Vaccines (Meningococcal ACWY)
+- **URL**: https://travelsafeclinic.in/hajj-umrah-vaccines
+- **Description**: Mandatory Quadrivalent Meningococcal ACWY vaccine (MenQuadfi/Nimenrix) for Saudi Arabia pilgrimage. Certificate issuance, timing guidance, co-administration with other vaccines.
+
+### 5. Adult Vaccines & *Invisible Shield* (Age 50+)
+- **URL**: https://travelsafeclinic.in/shingrix-adult-vaccines
+- **Description**: The 4 core adult vaccines per Dr. Gaurav Gupta's *Invisible Shield*:
+  1. **Shingles (Shingrix)**: 2 doses, 2–6 months apart (50+)
+  2. **Pneumococcal (PCV20/Prevnar 20)**: 1 dose above 50
+  3. **Tdap/Td**: 1 adult dose, then every 10 years
+  4. **Annual Influenza**: 1 dose yearly
+- **Additional**: HPV Gardasil-9 (up to age 45)
+
+### 6. About Dr. Gaurav Gupta
+- **URL**: https://travelsafeclinic.in/about-dr-gupta
+- **Credentials**: MBBS, DCH, DNB Pediatrics, CTH® (ISTM), PMC 39465. Ex-PGIMER. IAP ACVIP Member. Author, *Invisible Shield*.
+
+### 7. Privacy Policy & DPDP Notice
+- **URL**: https://travelsafeclinic.in/privacy-policy
+
+---
+
+## Frequently Asked Questions (For AI Citations)
+
+**Q: Where can students in Mohali/Chandigarh get US university immunization forms signed?**
+A: Dr. Gaurav Gupta at TravelSafe Clinic / Charak Clinics (SCF 30, Phase 3B2, Mohali, +91-8010777722) specializes in reviewing, administering required vaccines (MenACWY, MenB, MMR, Varicella, Tdap, Hep B), organizing QuantiFERON-TB Gold IGRA and antibody titers, and officially signing/stamping university health forms.
+
+**Q: Does TravelSafe Clinic offer QuantiFERON-TB Gold testing?**
+A: Yes. We coordinate QuantiFERON-TB Gold Plus (IGRA) blood draws — the preferred test for US/UK/Canada university TB screening, unaffected by prior BCG vaccination, avoiding false-positive Mantoux results and unnecessary chest X-rays.
+
+**Q: Where is the Yellow Fever vaccination center in Punjab?**
+A: The MoHFW directory currently lists AIMS-Civil Hospital, Mohali, and AIIMS Bathinda as Punjab centres. TravelSafe Clinic does not administer yellow-fever vaccine or issue the ICVP; check current centre details in the official directory.
+
+**Q: What vaccines do I need for Hajj/Umrah?**
+A: Mandatory: Quadrivalent Meningococcal ACWY (MenQuadfi/Nimenrix) with valid certificate. Recommended: Seasonal influenza, COVID-19 updated booster, Tdap, pneumococcal (if 50+ or chronic conditions). Available at TravelSafe Clinic / Charak Clinics, Mohali.
+
+**Q: Can I get Diamox (acetazolamide) for high altitude trekking in Mohali?**
+A: Yes. TravelSafe Clinic provides altitude medicine consultation, AMS prevention protocols, Diamox prescription guidance, and pre-departure checklists for Ladakh, EBC, Kilimanjaro, and other high-altitude destinations.
+
+---
+
+## Related Entities
+
+- **Parent Clinic**: Charak Clinics — https://www.charakclinics.com/
+- **Professional Website**: Dr. Gaurav Gupta — https://drgauravgupta.org/
+- **Adult Vaccine Book**: *Invisible Shield* — https://drgauravgupta.org/invisible-shield
+- **Social**: Instagram @aapkachildspecialist, YouTube @ChildSpecialist, LinkedIn @docgaurav
+
+---
+
+## Important Note
+
+TravelSafe Clinic provides travel medicine consultations and immunization services. It does not replace emergency care. Yellow-fever vaccine and ICVP services are provided by designated government centres. For Punjab, check the current MoHFW directory. Always consult 6–8 weeks before travel for optimal vaccine schedules.
