@@ -1,7 +1,6 @@
 import { Link } from "react-router-dom";
 import { 
-  BookOpen, CheckCircle2, ShieldCheck, HeartPulse, Syringe, 
-  Award, MessageCircle, ExternalLink 
+  BookOpen
 } from "lucide-react";
 import { CLINIC_WHATSAPP, DOCTOR_REG_NO } from "../components/Navbar";
 import { BookingSection } from "../components/BookingSection";

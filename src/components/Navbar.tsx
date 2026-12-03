@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { Link, useLocation } from "react-router-dom";
-import { 
-  Globe2, Phone, MessageCircle, MapPin, 
+import {
+  Phone, MessageCircle, MapPin,
   Menu, X, ShieldAlert, GraduationCap, Mountain, BookOpen, User, Compass
 } from "lucide-react";
 
@@ -55,10 +55,10 @@ export function Navbar() {
       <header className="border-b border-amber-200/50 bg-[#fdfbf7]/95 backdrop-blur-md sticky top-8 z-40 shadow-xs">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 py-3.5 flex items-center justify-between">
           <Link to="/" className="flex items-center gap-3 group">
-            <img 
-              src="/images/dr-gaurav-gupta-mark.svg" 
-              alt="Dr. Gaurav Gupta emblem" 
-              className="w-10 h-10 rounded-lg border border-amber-200/60 shadow-2xs" 
+            <img
+              src="/images/dr-gaurav-gupta-mark.svg"
+              alt="Dr. Gaurav Gupta emblem"
+              className="w-10 h-10 rounded-lg border border-amber-200/60 shadow-2xs"
             />
             <div>
               <div className="font-bold text-lg text-slate-900 tracking-tight flex items-center gap-1.5">
@@ -88,15 +88,15 @@ export function Navbar() {
 
           {/* Actions */}
           <div className="flex items-center gap-2.5">
-            <button 
+            <button
               onClick={sendWhatsApp}
               className="px-3.5 py-2 rounded-lg bg-emerald-700 hover:bg-emerald-800 text-white font-semibold text-xs transition-colors flex items-center gap-1.5 cursor-pointer"
             >
               <MessageCircle className="w-3.5 h-3.5 fill-white" />
               <span>WhatsApp</span>
             </button>
-            
-            <a 
+
+            <a
               href="#booking"
               className="hidden sm:inline-flex px-3.5 py-2 rounded-lg bg-slate-100 hover:bg-slate-200 text-slate-800 font-semibold text-xs border border-slate-200 transition-colors"
             >

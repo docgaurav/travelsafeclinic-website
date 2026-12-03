@@ -2,7 +2,7 @@ import { useState } from "react";
 import { Link } from "react-router-dom";
 import { 
   ShieldCheck, Clock, ArrowRight, MessageCircle, 
-  Award, BookOpen, ChevronDown, ChevronUp, Sliders,
+  Award, BookOpen, ChevronDown, ChevronUp,
   CheckCircle2, GraduationCap, HeartHandshake, Compass, ShieldAlert
 } from "lucide-react";
 import { Calculator } from "../components/Calculator";

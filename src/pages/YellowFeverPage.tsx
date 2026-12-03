@@ -1,31 +1,31 @@
 import { Link } from "react-router-dom";
-import { 
-  ShieldAlert, CheckCircle2, Clock, MapPin, Award, 
-  ExternalLink, MessageCircle, FileText, AlertCircle, BookOpen, ShieldCheck 
+import {
+  ShieldAlert, CheckCircle2, Clock, Award,
+  ExternalLink, MessageCircle, FileText, AlertCircle, BookOpen, ShieldCheck
 } from "lucide-react";
 import { CLINIC_WHATSAPP, DOCTOR_REG_NO } from "../components/Navbar";
 import { BookingSection } from "../components/BookingSection";
 
 export function YellowFeverPage() {
   const sendWhatsApp = () => {
-    const text = `Hello TravelSafe Clinic team, I am traveling to a Yellow Fever endemic country (Africa/South America) and need Dr. Gaurav Gupta's pre-travel consultation, malaria prophylaxis, and guidance regarding the Civil Hospital Mohali YF card.`;
+    const text = `Hello TravelSafe Clinic team, I am traveling to a Yellow Fever endemic country (Africa/South America) and need Dr. Gaurav Gupta's pre-travel consultation, malaria prophylaxis, and guidance regarding the official Yellow Fever Vaccination Centre information.`;
     window.open(`https://wa.me/${CLINIC_WHATSAPP}?text=${encodeURIComponent(text)}`, "_blank");
   };
 
   return (
     <div className="min-h-screen theme-light">
-      
+
       {/* Breadcrumb Navigation */}
       <div className="bg-[#0a1222] border-b border-white/5 py-3 px-4 sm:px-6">
         <div className="max-w-6xl mx-auto flex items-center gap-2 text-xs text-slate-400">
           <Link to="/" className="hover:text-emerald-400">Home</Link>
           <span>/</span>
-          <span className="text-emerald-400 font-medium">Yellow Fever Card Punjab (Mohali Center)</span>
+          <span className="text-emerald-400 font-medium">Yellow Fever Vaccination Centres in Punjab</span>
         </div>
       </div>
 
       <div className="max-w-6xl mx-auto px-4 sm:px-6 py-12 space-y-12">
-        
+
         {/* Header Block */}
         <div className="space-y-4">
           <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-yellow-500/10 border border-yellow-500/30 text-yellow-300 text-xs font-semibold">
@@ -34,7 +34,7 @@ export function YellowFeverPage() {
           </div>
 
           <h1 className="text-3xl sm:text-5xl font-extrabold text-white tracking-tight leading-tight">
-            Yellow Fever Vaccination Card in Punjab: Official Mohali Center Protocol
+            Yellow Fever Vaccination in Punjab: Official Centres & Travel Advice
           </h1>
 
           <div className="flex flex-wrap items-center gap-4 text-xs text-slate-400 pt-1 border-b border-white/10 pb-4">
@@ -52,13 +52,13 @@ export function YellowFeverPage() {
             Authoritative Regulatory Answer
           </div>
           <p className="text-sm sm:text-base text-slate-200 leading-relaxed font-normal">
-            <strong>In Punjab, the official WHO International Certificate of Vaccination or Prophylaxis (ICVP Yellow Card) is legally issued exclusively by designated government centers: Civil Hospital, Phase 6, SAS Nagar (Mohali) and AIIMS Bathinda.</strong> No private hospital or private practitioner can legally issue this certificate. TravelSafe Clinic provides mandatory pre-travel medical screening, medical contraindication waiver certificates, and co-scheduled travel biologics before you attend the government center.
+            The Ministry of Health and Family Welfare currently lists two designated Yellow Fever Vaccination Centres in Punjab: AIMS-Civil Hospital, Mohali, and AIIMS Bathinda. TravelSafe Clinic offers travel-health advice; it does not administer yellow-fever vaccine or issue the ICVP. Check the official directory for current addresses, schedules, and requirements before visiting. 
           </p>
         </div>
 
         {/* Two-Column Comparison: Civil Hospital Mohali vs TravelSafe Clinic */}
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8 items-stretch">
-          
+
           {/* Card 1: Official Designated Center */}
           <div className="bg-slate-900/90 border border-yellow-500/30 rounded-2xl p-6 sm:p-8 space-y-6 flex flex-col justify-between shadow-xl">
             <div className="space-y-4">
@@ -70,17 +70,17 @@ export function YellowFeverPage() {
               </div>
 
               <h2 className="text-xl font-bold text-white">
-                Civil Hospital, Phase 6, Mohali
+                AIMS-Civil Hospital, Mohali
               </h2>
 
               <p className="text-xs text-slate-300 leading-relaxed">
-                Designated by the Ministry of Health and Family Welfare (MoHFW), Government of India, to administer the live-attenuated 17D yellow fever vaccine and issue the yellow ICVP booklet.
+                The current MoHFW directory lists this centre at 56 A, Sector 56, SAS Nagar, Mohali, Punjab 160055.
               </p>
 
               <div className="bg-slate-950 p-4 rounded-xl border border-white/5 space-y-2.5 text-xs">
                 <div className="flex items-start gap-2 text-slate-300">
                   <Clock className="w-4 h-4 text-yellow-400 shrink-0 mt-0.5" />
-                  <span><strong>Operating Days:</strong> Inoculations are conducted on Tuesdays and Thursdays (10:00 AM to 1:00 PM). Arrive early as vial batch openings require cohort sizes.</span>
+                  <span><strong>Operating Days:</strong> The current MoHFW directory lists vaccination on Tuesdays and Fridays, 9:00 AM–1:30 PM. Check the directory before travel because schedules can change.</span>
                 </div>
                 <div className="flex items-start gap-2 text-slate-300">
                   <FileText className="w-4 h-4 text-yellow-400 shrink-0 mt-0.5" />
@@ -88,14 +88,14 @@ export function YellowFeverPage() {
                 </div>
                 <div className="flex items-start gap-2 text-slate-300">
                   <AlertCircle className="w-4 h-4 text-yellow-400 shrink-0 mt-0.5" />
-                  <span><strong>Validity Timeline:</strong> The card becomes legally valid for border immigration exactly <strong>10 days</strong> post-vaccination. Under current WHO rules, validity is lifelong.</span>
+                  <span><strong>Validity Timeline:</strong> The ICVP becomes valid 10 days after vaccination and is valid for the lifetime of the vaccinee under the International Health Regulations.</span>
                 </div>
               </div>
             </div>
 
             <div className="pt-4 border-t border-white/10">
               <a
-                href="https://ihpoe.mohfw.gov.in/"
+                href="https://ihpoe.mohfw.gov.in/vaccination_centres.php/vaccination_centres.php"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="w-full py-3 rounded-xl bg-yellow-500 hover:bg-yellow-400 text-slate-950 font-bold text-xs transition-colors flex items-center justify-center gap-2 shadow"
@@ -127,15 +127,15 @@ export function YellowFeverPage() {
               <div className="bg-slate-950 p-4 rounded-xl border border-white/5 space-y-2.5 text-xs">
                 <div className="flex items-start gap-2 text-slate-300">
                   <CheckCircle2 className="w-4 h-4 text-emerald-400 shrink-0 mt-0.5" />
-                  <span><strong>Medical Contraindication Waivers:</strong> Official stamped exemption certificates for travelers aged 60+, pregnant women, or immunosuppressed patients who cannot receive live virus vaccines.</span>
+                  <span><strong>Medical Contraindication Waivers:</strong> Travel-health consultation: discuss your itinerary, vaccine history, and questions with a clinician.</span>
                 </div>
                 <div className="flex items-start gap-2 text-slate-300">
                   <CheckCircle2 className="w-4 h-4 text-emerald-400 shrink-0 mt-0.5" />
-                  <span><strong>Malaria Chemoprophylaxis:</strong> Prescriptions for Atovaquone-Proguanil (Malarone) or Doxycycline tailored to safari zones where chloroquine resistance is widespread.</span>
+                  <span><strong>Malaria Chemoprophylaxis:</strong> TravelSafe provides pre-travel advice. Vaccine and medicine decisions depend on your individual itinerary and clinical assessment.</span>
                 </div>
                 <div className="flex items-start gap-2 text-slate-300">
                   <CheckCircle2 className="w-4 h-4 text-emerald-400 shrink-0 mt-0.5" />
-                  <span><strong>Co-Scheduled Vaccines:</strong> Administering Typhoid (TCV), Hepatitis A, Meningococcal ACWY, and Rabies PrEP under WHO cold-chain storage.</span>
+                  <span><strong>Co-Scheduled Vaccines:</strong> For yellow-fever vaccination and the ICVP, contact a designated government centre listed by MoHFW.</span>
                 </div>
               </div>
             </div>

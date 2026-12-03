@@ -24,7 +24,8 @@ export function RouteSeo() {
     const path = pathname.length > 1 ? pathname.replace(/\/$/, "") : pathname;
     const route = seo.routes.find((r) => r.path === path);
     const meta = route ?? NOT_FOUND;
-    const url = seo.origin + (route ? route.path : "/");
+    const canonicalPath = route && route.path !== "/" ? `${route.path}/` : "/";
+    const url = seo.origin + canonicalPath;
 
     document.title = meta.title;
     upsert("meta", "name", "description", "content", meta.description);

@@ -1,9 +1,9 @@
 import { Link } from "react-router-dom";
-import { 
-  User, Award, ShieldCheck, BookOpen, GraduationCap, 
-  MapPin, Phone, MessageCircle, FileText, CheckCircle2 
+import {
+  Award, ShieldCheck, BookOpen, GraduationCap,
+  Phone, MessageCircle, CheckCircle2
 } from "lucide-react";
-import { CLINIC_PHONE, CLINIC_WHATSAPP, CLINIC_EMAIL, DOCTOR_REG_NO } from "../components/Navbar";
+import { CLINIC_PHONE, CLINIC_WHATSAPP, DOCTOR_REG_NO } from "../components/Navbar";
 
 export function AboutDoctorPage() {
   const sendWhatsApp = () => {
@@ -13,7 +13,7 @@ export function AboutDoctorPage() {
 
   return (
     <div className="min-h-screen theme-light">
-      
+
       {/* Breadcrumb Navigation */}
       <div className="bg-[#0a1222] border-b border-white/5 py-3 px-4 sm:px-6">
         <div className="max-w-5xl mx-auto flex items-center gap-2 text-xs text-slate-400">
@@ -24,15 +24,15 @@ export function AboutDoctorPage() {
       </div>
 
       <div className="max-w-5xl mx-auto px-4 sm:px-6 py-12 space-y-12">
-        
+
         {/* Physician Profile Card */}
         <div className="bg-slate-900/90 border border-white/15 rounded-3xl p-6 sm:p-10 shadow-2xl space-y-8">
-          
+
           <div className="grid grid-cols-1 md:grid-cols-12 gap-8 items-center">
             <div className="md:col-span-4 flex justify-center">
               <div className="relative w-48 h-48 sm:w-56 sm:h-56 rounded-2xl overflow-hidden border-2 border-emerald-400/40 shadow-2xl shadow-emerald-500/10">
-                <img 
-                  src="/images/dr-gaurav-gupta.jpg" 
+                <img
+                  src="/images/dr-gaurav-gupta.jpg"
                   alt="Dr. Gaurav Gupta, DCH, DNB, CTH®"
                   className="w-full h-full object-cover"
                 />

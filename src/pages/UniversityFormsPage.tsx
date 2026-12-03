@@ -1,7 +1,6 @@
 import { Link } from "react-router-dom";
 import { 
-  GraduationCap, CheckCircle2, AlertTriangle, FileCheck, Clock, 
-  ShieldCheck, ArrowRight, BookOpen, ExternalLink, MessageCircle
+  GraduationCap, FileCheck, Clock, BookOpen, MessageCircle
 } from "lucide-react";
 import { CLINIC_WHATSAPP, DOCTOR_REG_NO } from "../components/Navbar";
 import { BookingSection } from "../components/BookingSection";
