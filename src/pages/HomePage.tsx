@@ -456,9 +456,9 @@ export function HomePage() {
                 </span>
                 <Award className="w-5 h-5 text-yellow-600" />
               </div>
-              <h3 className="text-lg font-bold text-slate-900">Civil Hospital, Phase 6, Mohali</h3>
+              <h3 className="text-lg font-bold text-slate-900">Official Punjab centres listed by MoHFW</h3>
               <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                Under Government of India rules, the official Yellow Fever International Certificate (ICVP) can only be issued by designated government centers (Civil Hospital Phase 6, Mohali & AIIMS Bathinda). Carry your original passport on Tuesdays and Thursdays (10:00 AM – 1:00 PM).
+                The MoHFW directory currently lists AIMS-Civil Hospital, Mohali and AIIMS Bathinda as Punjab yellow-fever vaccination centres. Carry your original passport and check the official directory for the current day and time before travelling; TravelSafe provides consultation and preparation, not government-issued ICVPs.
               </p>
               <div className="pt-2">
                 <Link

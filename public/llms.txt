@@ -9,34 +9,34 @@ TravelSafe Clinic is the dedicated travel medicine and study-abroad immunization
 
 **Location**: SCF 30, Ground Floor, Phase 3B-2, Sector 60, SAS Nagar (Mohali), Punjab 160059, India.
 
-**Contact**: +91-8010777722 (Call) | +91-9653010203 (WhatsApp) | Video Consult: INR 1,000
+**Contact**: +91-8010777722 (Call) | +91-9653010203 (WhatsApp) | Teleconsultation Available
 
 ---
 
 ## Core Clinical Services & Pages
 
 ### 1. University Immunization Form Clearance (USA, Canada, UK, Australia, Europe)
-- **URL**: https://travelsafeclinic.in/university-immunization-form
+- **URL**: https://travelsafeclinic.in/university-immunization-form/
 - **Description**: Complete medical clearance for international university admission. Verification, catch-up vaccines, antibody titers, QuantiFERON-TB Gold IGRA testing, and official physician signature + clinic stamp on university health forms.
 - **Key Vaccines**: Meningococcal ACWY (MenQuadfi/Nimenrix), Meningococcal B (Bexsero/Trumenba), MMR, Varicella, Tdap, Hepatitis B, Hepatitis A, Typhoid Conjugate.
 - **TB Screening**: QuantiFERON-TB Gold Plus (IGRA) — unaffected by BCG, no false positives, accepted without chest X-ray.
 - **Timeline**: Start 6–8 weeks before university departure.
 
 ### 2. Yellow Fever Vaccination Guidance (Punjab)
-- **URL**: https://travelsafeclinic.in/yellow-fever-card-punjab
+- **URL**: https://travelsafeclinic.in/yellow-fever-card-punjab/
 - **Description**: Official advisory on Yellow Fever requirements for travel to Africa, South America. The MoHFW directory lists AIMS-Civil Hospital, Mohali, and AIIMS Bathinda as the two Punjab centres; verify current details in the official directory.
 - **Services**: Risk assessment, exemption letters, International Certificate of Vaccination guidance.
 
 ### 3. High Altitude & Trekking Medicine (Ladakh, EBC, Diamox)
-- **URL**: https://travelsafeclinic.in/ladakh-ebc-altitude
+- **URL**: https://travelsafeclinic.in/ladakh-ebc-altitude/
 - **Description**: Acute Mountain Sickness (AMS) prevention, Diamox (acetazolamide) protocols, HAPE/HACE recognition, pre-acclimatization planning for Ladakh, Everest Base Camp, Kilimanjaro, high-altitude treks.
 
 ### 4. Hajj & Umrah Vaccines (Meningococcal ACWY)
-- **URL**: https://travelsafeclinic.in/hajj-umrah-vaccines
+- **URL**: https://travelsafeclinic.in/hajj-umrah-vaccines/
 - **Description**: Mandatory Quadrivalent Meningococcal ACWY vaccine (MenQuadfi/Nimenrix) for Saudi Arabia pilgrimage. Certificate issuance, timing guidance, co-administration with other vaccines.
 
 ### 5. Adult Vaccines & *Invisible Shield* (Age 50+)
-- **URL**: https://travelsafeclinic.in/shingrix-adult-vaccines
+- **URL**: https://travelsafeclinic.in/shingrix-adult-vaccines/
 - **Description**: The 4 core adult vaccines per Dr. Gaurav Gupta's *Invisible Shield*:
   1. **Shingles (Shingrix)**: 2 doses, 2–6 months apart (50+)
   2. **Pneumococcal (PCV20/Prevnar 20)**: 1 dose above 50
@@ -45,11 +45,11 @@ TravelSafe Clinic is the dedicated travel medicine and study-abroad immunization
 - **Additional**: HPV Gardasil-9 (up to age 45)
 
 ### 6. About Dr. Gaurav Gupta
-- **URL**: https://travelsafeclinic.in/about-dr-gupta
+- **URL**: https://travelsafeclinic.in/about-dr-gupta/
 - **Credentials**: MBBS, DCH, DNB Pediatrics, CTH® (ISTM), PMC 39465. Ex-PGIMER. IAP ACVIP Member. Author, *Invisible Shield*.
 
 ### 7. Privacy Policy & DPDP Notice
-- **URL**: https://travelsafeclinic.in/privacy-policy
+- **URL**: https://travelsafeclinic.in/privacy-policy/
 
 ---
 

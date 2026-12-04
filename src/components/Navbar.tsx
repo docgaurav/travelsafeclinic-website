@@ -14,6 +14,8 @@ export const DOCTOR_REG_NO = "PMC 39465";
 export function Navbar() {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const location = useLocation();
+  const currentPath = location.pathname.length > 1 ? location.pathname.replace(/\/+$/, "") : location.pathname;
+  const hasBookingSection = !["/about-dr-gupta", "/privacy-policy"].includes(currentPath);
 
   const navLinks = [
     { to: "/university-immunization-form", label: "Students Abroad", icon: GraduationCap },
@@ -71,7 +73,7 @@ export function Navbar() {
           {/* Desktop Links */}
           <nav className="hidden xl:flex items-center gap-6 text-xs font-semibold text-slate-600">
             {navLinks.map((link) => {
-              const active = location.pathname === link.to;
+              const active = currentPath === link.to;
               return (
                 <Link
                   key={link.to}
@@ -96,12 +98,21 @@ export function Navbar() {
               <span>WhatsApp</span>
             </button>
 
-            <a
-              href="#booking"
-              className="hidden sm:inline-flex px-3.5 py-2 rounded-lg bg-slate-100 hover:bg-slate-200 text-slate-800 font-semibold text-xs border border-slate-200 transition-colors"
-            >
-              Book Consultation
-            </a>
+            {hasBookingSection ? (
+              <a
+                href="#booking"
+                className="hidden sm:inline-flex px-3.5 py-2 rounded-lg bg-slate-100 hover:bg-slate-200 text-slate-800 font-semibold text-xs border border-slate-200 transition-colors"
+              >
+                Book Consultation
+              </a>
+            ) : (
+              <Link
+                to="/#booking"
+                className="hidden sm:inline-flex px-3.5 py-2 rounded-lg bg-slate-100 hover:bg-slate-200 text-slate-800 font-semibold text-xs border border-slate-200 transition-colors"
+              >
+                Book Consultation
+              </Link>
+            )}
 
             {/* Mobile Menu Button */}
             <button
