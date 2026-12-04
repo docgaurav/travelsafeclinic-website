@@ -73,7 +73,7 @@ export function Calculator() {
               {/* Step 2: Departure Timeline Slider */}
               <div className="space-y-3">
                 <div className="flex items-center justify-between">
-                  <label className="text-xs font-bold text-slate-700 uppercase tracking-wider flex items-center gap-2">
+                  <label htmlFor="calc-weeks-slider" className="text-xs font-bold text-slate-700 uppercase tracking-wider flex items-center gap-2">
                     <span className="w-5 h-5 rounded-full bg-teal-600 text-white flex items-center justify-center text-[10px] font-bold">2</span>
                     Time Remaining Until Departure
                   </label>
@@ -83,6 +83,7 @@ export function Calculator() {
                 </div>
 
                 <input 
+                  id="calc-weeks-slider"
                   type="range" 
                   min="1" 
                   max="10" 
@@ -204,16 +205,23 @@ export function Calculator() {
                       </>
                     ) : calcPersona.includes("Safari") ? (
                       <>
-                        <span className="px-2 py-1 rounded bg-yellow-100 text-yellow-900 text-[11px] font-medium border border-yellow-300">Civil Hospital Mohali YF Card</span>
+                        <span className="px-2 py-1 rounded bg-yellow-100 text-yellow-900 text-[11px] font-medium border border-yellow-300">MoHFW Designated YF Centre</span>
                         <span className="px-2 py-1 rounded bg-teal-100 text-teal-800 text-[11px] font-medium border border-teal-200">Malarone Prophylaxis</span>
                         <span className="px-2 py-1 rounded bg-teal-100 text-teal-800 text-[11px] font-medium border border-teal-200">Typhoid (TCV)</span>
                         <span className="px-2 py-1 rounded bg-white text-slate-700 border border-slate-200 text-[11px]">Rabies PrEP</span>
                       </>
-                    ) : calcPersona.includes("Altitude") ? (
+                    ) : calcPersona.includes("Himalayan") ? (
                       <>
                         <span className="px-2 py-1 rounded bg-teal-100 text-teal-800 text-[11px] font-medium border border-teal-200">Diamox Acclimatization Kit</span>
                         <span className="px-2 py-1 rounded bg-teal-100 text-teal-800 text-[11px] font-medium border border-teal-200">Pulse Oximetry Protocol</span>
                         <span className="px-2 py-1 rounded bg-white text-slate-700 border border-slate-200 text-[11px]">Tetanus Booster</span>
+                      </>
+                    ) : calcPersona.includes("Hajj") ? (
+                      <>
+                        <span className="px-2 py-1 rounded bg-teal-100 text-teal-800 text-[11px] font-medium border border-teal-200">MenACWY Certificate</span>
+                        <span className="px-2 py-1 rounded bg-teal-100 text-teal-800 text-[11px] font-medium border border-teal-200">Seasonal Influenza</span>
+                        <span className="px-2 py-1 rounded bg-teal-100 text-teal-800 text-[11px] font-medium border border-teal-200">PCV20 (Age 50+ / Chronic)</span>
+                        <span className="px-2 py-1 rounded bg-white text-slate-700 border border-slate-200 text-[11px]">Polio Booster (if applicable)</span>
                       </>
                     ) : (
                       <>

@@ -57,4 +57,20 @@ writeFileSync(
   join(dist, "sitemap.xml"),
   `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls}\n</urlset>\n`
 );
-console.log(`postbuild-seo: wrote ${routes.length} route pages and sitemap.xml`);
+
+let notFoundHtml = base;
+notFoundHtml = swap(notFoundHtml, /<title>[\s\S]*?<\/title>/, "<title>Page not found | TravelSafe Clinic</title>");
+notFoundHtml = swap(
+  notFoundHtml,
+  /<meta name="description" content="[^"]*"/,
+  '<meta name="description" content="This page does not exist. Return to the TravelSafe Clinic home page."'
+);
+notFoundHtml = notFoundHtml.replace(/<link rel="canonical" href="[^"]*"\s*\/?>\s*/i, "");
+notFoundHtml = notFoundHtml.replace("</head>", '  <meta name="robots" content="noindex,follow" />\n  </head>');
+notFoundHtml = notFoundHtml.replace(
+  '<div id="root"></div>',
+  '<div id="root"><main class="max-w-2xl mx-auto px-4 py-32 text-center"><h1 class="text-3xl sm:text-4xl font-extrabold text-slate-900">Page not found</h1><p class="mt-4 text-slate-600">The page you are looking for does not exist or has moved.</p><a href="/" class="inline-block mt-8 px-6 py-3 rounded-xl bg-teal-600 hover:bg-teal-700 text-white font-bold">Back to home</a></main></div>'
+);
+writeFileSync(join(dist, "404.html"), notFoundHtml);
+
+console.log(`postbuild-seo: wrote ${routes.length} route pages, 404.html, and sitemap.xml`);

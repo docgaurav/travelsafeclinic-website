@@ -37,8 +37,9 @@ export function BookingSection() {
           <form onSubmit={handleWhatsAppBooking} className="space-y-5">
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
               <div>
-                <label className="text-sm font-semibold text-slate-800 block mb-1.5">Your Full Name</label>
+                <label htmlFor="booking-name" className="text-sm font-semibold text-slate-800 block mb-1.5">Your Full Name</label>
                 <input 
+                  id="booking-name"
                   type="text" 
                   required
                   value={name}
@@ -49,8 +50,9 @@ export function BookingSection() {
               </div>
 
               <div>
-                <label className="text-sm font-semibold text-slate-800 block mb-1.5">WhatsApp / Phone Number</label>
+                <label htmlFor="booking-phone" className="text-sm font-semibold text-slate-800 block mb-1.5">WhatsApp / Phone Number</label>
                 <input 
+                  id="booking-phone"
                   type="tel" 
                   required
                   value={phone}
@@ -61,8 +63,9 @@ export function BookingSection() {
               </div>
 
               <div>
-                <label className="text-sm font-semibold text-slate-800 block mb-1.5">Your Primary Need</label>
+                <label htmlFor="booking-category" className="text-sm font-semibold text-slate-800 block mb-1.5">Your Primary Need</label>
                 <select
+                  id="booking-category"
                   value={category}
                   onChange={(e) => setCategory(e.target.value)}
                   className="w-full bg-slate-50 border border-slate-300 rounded-lg px-4 py-3 text-sm sm:text-base text-slate-900 focus:outline-none focus:border-teal-600 focus:bg-white transition-colors"
@@ -77,8 +80,9 @@ export function BookingSection() {
               </div>
 
               <div>
-                <label className="text-sm font-semibold text-slate-800 block mb-1.5">Planned Departure Date / Form Deadline</label>
+                <label htmlFor="booking-date" className="text-sm font-semibold text-slate-800 block mb-1.5">Planned Departure Date / Form Deadline</label>
                 <input 
+                  id="booking-date"
                   type="date" 
                   value={travelDate}
                   onChange={(e) => setTravelDate(e.target.value)}

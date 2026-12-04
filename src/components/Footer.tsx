@@ -41,7 +41,7 @@ export function Footer() {
             </li>
             <li>
               <Link to="/yellow-fever-card-punjab" className="hover:text-teal-300 transition-colors">
-                Yellow Fever Guidance (Civil Hospital Mohali)
+                Yellow Fever Guidance (Punjab Centres)
               </Link>
             </li>
             <li>

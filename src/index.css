@@ -63,9 +63,13 @@
 
 .theme-light .text-white { color: #0f172a; }
 .theme-light .bg-emerald-600 .text-white,
+.theme-light .bg-emerald-700 .text-white,
 .theme-light .bg-teal-600 .text-white,
+.theme-light .bg-teal-700 .text-white,
 .theme-light .bg-emerald-600.text-white,
-.theme-light .bg-teal-600.text-white { color: #ffffff; }
+.theme-light .bg-emerald-700.text-white,
+.theme-light .bg-teal-600.text-white,
+.theme-light .bg-teal-700.text-white { color: #ffffff; }
 .theme-light .text-slate-100,
 .theme-light .text-slate-200,
 .theme-light .text-slate-300 { color: #334155; }
