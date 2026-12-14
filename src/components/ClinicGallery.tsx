@@ -79,7 +79,7 @@ export function ClinicGallery() {
               <span>Location & Hours</span>
             </h3>
             <p className="text-base text-slate-700 leading-relaxed font-medium">
-              Charak Clinics, SCF 30, Phase 3B2, Sector 60, SAS Nagar (Mohali), Punjab 160059
+              Charak Clinics, SCF 30, Ground Floor, Phase 3B-2, Sector 60, SAS Nagar (Mohali), Punjab 160059
             </p>
             <div className="space-y-1.5 text-base text-slate-700 pt-3 border-t border-slate-200">
               <p className="font-bold text-slate-900">Clinic Timings:</p>

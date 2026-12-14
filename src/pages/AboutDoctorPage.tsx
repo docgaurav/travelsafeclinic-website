@@ -42,7 +42,7 @@ export function AboutDoctorPage() {
             <div className="md:col-span-8 space-y-4">
               <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-500/10 border border-emerald-500/30 text-emerald-300 text-xs font-semibold">
                 <ShieldCheck className="w-3.5 h-3.5 text-emerald-400" />
-                <span>ISTM Certified Travel Medicine Specialist</span>
+                <span>Certificate in Travel Health (CTH®), ISTM</span>
               </div>
 
               <h1 className="text-3xl sm:text-4xl font-extrabold text-white tracking-tight">
@@ -52,7 +52,7 @@ export function AboutDoctorPage() {
               <div className="text-xs text-slate-300 space-y-1">
                 <div><strong>State Medical Council:</strong> Punjab Medical Council (PMC)</div>
                 <div><strong>Registration Number:</strong> <span className="text-emerald-400 font-mono font-bold">{DOCTOR_REG_NO}</span></div>
-                <div><strong>Primary Practice Facility:</strong> Charak Clinics, SCF 30, Phase 3B2, Sector 60, SAS Nagar (Mohali), Punjab 160059</div>
+                <div><strong>Primary Practice Facility:</strong> Charak Clinics, SCF 30, Ground Floor, Phase 3B-2, Sector 60, SAS Nagar (Mohali), Punjab 160059</div>
               </div>
 
               <p className="text-xs sm:text-sm text-slate-300 leading-relaxed font-normal">
@@ -146,8 +146,8 @@ export function AboutDoctorPage() {
           <h2 className="text-lg font-bold text-white">Verified Clinical Experience</h2>
           <div className="grid grid-cols-2 sm:grid-cols-4 gap-4 pt-2">
             <div className="bg-slate-950 p-4 rounded-xl border border-white/5">
-              <div className="text-2xl font-bold text-white">30+</div>
-              <div className="text-[11px] text-slate-400">Years in Clinical Medicine</div>
+              <div className="text-2xl font-bold text-white">Since 2002</div>
+              <div className="text-[11px] text-slate-400">Caring for patients</div>
             </div>
             <div className="bg-slate-950 p-4 rounded-xl border border-white/5">
               <div className="text-2xl font-bold text-emerald-400">500+</div>

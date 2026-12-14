@@ -30,7 +30,7 @@ export function HomePage() {
             <div className="lg:col-span-7 space-y-6">
               <div className="flex items-center gap-2 text-xs font-semibold text-teal-800 tracking-wide">
                 <ShieldCheck className="w-4 h-4 text-teal-700 shrink-0" />
-                <span>ISTM Certified Travel Medicine • Punjab Medical Council: {DOCTOR_REG_NO}</span>
+                <span>Certificate in Travel Health (CTH®), ISTM • Punjab Medical Council: {DOCTOR_REG_NO}</span>
               </div>
 
               <h1 className="text-4xl sm:text-5xl font-bold tracking-tight text-slate-900 leading-[1.18]">
@@ -65,8 +65,8 @@ export function HomePage() {
               {/* Clean Clinical Trust Metrics */}
               <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 pt-6 border-t border-slate-200">
                 <div className="bg-white p-3.5 rounded-lg border border-slate-200">
-                  <div className="text-lg font-bold text-slate-900">30+ Yrs</div>
-                  <div className="text-xs text-slate-600 font-medium">Clinical Experience</div>
+                  <div className="text-lg font-bold text-slate-900">Since 2002</div>
+                  <div className="text-xs text-slate-600 font-medium">Caring for patients</div>
                 </div>
                 <div className="bg-white p-3.5 rounded-lg border border-slate-200">
                   <div className="text-lg font-bold text-slate-900">50 hrs</div>
@@ -78,7 +78,7 @@ export function HomePage() {
                 </div>
                 <div className="bg-white p-3.5 rounded-lg border border-slate-200">
                   <div className="text-lg font-bold text-slate-900">CTH®</div>
-                  <div className="text-xs text-slate-600 font-medium">ISTM Travel Specialist</div>
+                  <div className="text-xs text-slate-600 font-medium">Certificate in Travel Health</div>
                 </div>
               </div>
             </div>
@@ -103,7 +103,7 @@ export function HomePage() {
                     />
                     <div>
                       <div className="font-bold text-slate-900 text-base">Dr. Gaurav Gupta, DCH, DNB</div>
-                      <div className="text-xs text-teal-700 font-semibold">ISTM Certified Travel Health Specialist</div>
+                      <div className="text-xs text-teal-700 font-semibold">Certificate in Travel Health (CTH®), ISTM</div>
                       <div className="text-[11px] text-slate-500">Reg: {DOCTOR_REG_NO}</div>
                     </div>
                   </div>
@@ -112,18 +112,28 @@ export function HomePage() {
                     "Whether you are a grandparent flying to meet a new grandchild, a student preparing university forms, or traveling for a holiday, we make travel protection simple and safe."
                   </p>
 
-                  <div className="pt-3 flex items-center justify-between text-xs border-t border-slate-100">
+                  <div className="pt-3 flex flex-wrap items-center justify-between gap-2 text-xs border-t border-slate-100">
                     <span className="text-slate-500 flex items-center gap-1.5 font-medium">
                       <Clock className="w-3.5 h-3.5 text-teal-600" />
                       Mon – Sat • 10:30–2, 4:30–7
                     </span>
-                    <Link 
-                      to="/about-dr-gupta"
-                      className="text-teal-700 hover:text-teal-800 font-bold flex items-center gap-1"
-                    >
-                      <span>Doctor Profile</span>
-                      <ArrowRight className="w-3.5 h-3.5" />
-                    </Link>
+                    <div className="flex items-center gap-3">
+                      <Link 
+                        to="/about-dr-gupta"
+                        className="text-teal-700 hover:text-teal-800 font-bold flex items-center gap-1"
+                      >
+                        <span>Doctor Profile</span>
+                        <ArrowRight className="w-3.5 h-3.5" />
+                      </Link>
+                      <a
+                        href="https://drgauravgupta.org"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="text-slate-600 hover:text-teal-700 underline"
+                      >
+                        More about Dr Gaurav Gupta: drgauravgupta.org
+                      </a>
+                    </div>
                   </div>
                 </div>
               </div>

@@ -64,6 +64,16 @@ export function Footer() {
                 About Dr. Gaurav Gupta, DCH, DNB, CTH®
               </Link>
             </li>
+            <li>
+              <a
+                href="https://drgauravgupta.org"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="hover:text-teal-300 transition-colors"
+              >
+                More about Dr Gaurav Gupta: drgauravgupta.org
+              </a>
+            </li>
           </ul>
         </div>
 
@@ -73,7 +83,7 @@ export function Footer() {
           <div className="space-y-2.5 text-sm text-slate-300">
             <div className="flex items-start gap-2">
               <MapPin className="w-4 h-4 text-teal-400 shrink-0 mt-0.5" />
-              <span>Charak Clinics, SCF 30, Phase 3B2, Sector 60, SAS Nagar (Mohali), Punjab 160059</span>
+              <span>Charak Clinics, SCF 30, Ground Floor, Phase 3B-2, Sector 60, SAS Nagar (Mohali), Punjab 160059</span>
             </div>
             <div className="flex items-center gap-2">
               <Phone className="w-4 h-4 text-teal-400 shrink-0" />
