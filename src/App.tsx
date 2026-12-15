@@ -10,6 +10,8 @@ import { HajjUmrahPage } from "./pages/HajjUmrahPage";
 import { AdultVaccinesPage } from "./pages/AdultVaccinesPage";
 import { AboutDoctorPage } from "./pages/AboutDoctorPage";
 import { PrivacyPolicyPage } from "./pages/PrivacyPolicyPage";
+import { StudentExchangePage } from "./pages/StudentExchangePage";
+import { FakeYellowFeverPage } from "./pages/FakeYellowFeverPage";
 import { RouteSeo } from "./components/RouteSeo";
 
 function ScrollToTop() {
@@ -56,6 +58,8 @@ export function AppShell() {
           <Route path="/hajj-umrah-vaccines" element={<HajjUmrahPage />} />
           <Route path="/shingrix-adult-vaccines" element={<AdultVaccinesPage />} />
           <Route path="/about-dr-gupta" element={<AboutDoctorPage />} />
+          <Route path="/student-exchange-health-checklist" element={<StudentExchangePage />} />
+          <Route path="/fake-yellow-fever-certificates" element={<FakeYellowFeverPage />} />
           <Route path="/privacy-policy" element={<PrivacyPolicyPage />} />
           <Route path="*" element={<NotFound />} />
         </Routes>

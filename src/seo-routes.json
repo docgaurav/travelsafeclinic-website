@@ -44,6 +44,18 @@
       "description": "Credentials, registration (PMC 39465), memberships and publications of Dr. Gaurav Gupta, pediatrician and ISTM-certified travel health physician at Charak Clinics, Phase 3B2, Mohali."
     },
     {
+      "path": "/student-exchange-health-checklist",
+      "name": "Student Exchange Health Checklist",
+      "title": "Student Exchange Health Checklist | TravelSafe Clinic Mohali",
+      "description": "Going on a school or college exchange? A doctor's checklist for vaccines, health insurance, medicines and emergency contacts before you leave."
+    },
+    {
+      "path": "/fake-yellow-fever-certificates",
+      "name": "Fake Yellow Fever Certificates",
+      "title": "Fake Yellow Fever Certificates: Risks for Travellers | TravelSafe Clinic",
+      "description": "A bought yellow fever card gives no protection and can get you quarantined or refused boarding. How to get a genuine certificate in Punjab instead."
+    },
+    {
       "path": "/privacy-policy",
       "name": "Privacy Policy",
       "title": "Privacy Policy & DPDP Notice | TravelSafe Clinic",
