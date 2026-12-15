@@ -20,6 +20,12 @@
       "description": "Find where yellow-fever vaccination is administered in Punjab, what to carry and when your ICVP becomes valid. TravelSafe Clinic, Mohali offers travel advice; confirm centre availability and timings before visiting."
     },
     {
+      "path": "/fake-yellow-fever-certificates",
+      "name": "Fake Yellow Fever Certificates",
+      "title": "Fake Yellow Fever Certificates: Risks for Travellers | TravelSafe Clinic",
+      "description": "A bought yellow fever card gives no protection and can get you quarantined or refused boarding. How to get a genuine certificate in Punjab instead."
+    },
+    {
       "path": "/ladakh-ebc-altitude",
       "name": "High Altitude Medicine",
       "title": "High Altitude Medicine for Ladakh, Everest Base Camp & Treks | TravelSafe Clinic",
