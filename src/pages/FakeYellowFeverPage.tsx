@@ -21,12 +21,19 @@ export function FakeYellowFeverPage() {
         at the airport told reporters that staff were seeing between 20 and 50 forged cards a day.
       </p>
 
-      <H2 id="still-a-problem">The problem has not gone away</H2>
+      <H2 id="still-a-problem">Still happening in 2025 and 2026</H2>
       <p>
-        A 2022 study of 400 travellers leaving Khartoum airport in Sudan found that 63% of the vaccination
-        certificates checked were counterfeit, even though most travellers said they had been vaccinated. In October
-        2025, an investigation by Daily Maverick reported border officials at the Kasindi crossing between Congo and
-        Uganda selling fraudulent yellow fever documents for bribes.
+        In August 2026, a Telegraph investigation in Malawi found health officials at the Lilongwe and Blantyre
+        airports selling yellow fever certificates to travellers who had never been vaccinated, for about US$21 each.
+        The certificates carried an official Ministry of Health stamp. A spokesman for the WHO Regional Office for Africa
+        told the paper that fraudulent certificates undermine a cornerstone of the International Health Regulations. In
+        October 2025, an investigation by Daily Maverick reported border officials at the Kasindi crossing between Congo
+        and Uganda selling fraudulent yellow fever documents for bribes.
+      </p>
+      <p>
+        The clearest measurement of the problem comes from a peer-reviewed study in Sudan. Researchers checked the
+        certificates of 400 travellers leaving Khartoum airport in late 2021 and found that 63% were counterfeit, even
+        though 88% of the travellers said they had been vaccinated. The study was published in December 2022.
       </p>
 
       <H2 id="why-dangerous">Why a fake card is dangerous</H2>
@@ -73,8 +80,9 @@ export function FakeYellowFeverPage() {
 
       <H2 id="sources">Sources</H2>
       <ul className="list-disc pl-6 space-y-2 text-sm text-slate-600">
-        <li>Abdalla and colleagues (2022). The global health challenge of counterfeit vaccination certificates: yellow fever vaccination among travelers departing from Khartoum International Airport in Sudan.</li>
+        <li>Mhango H. Officials selling yellow fever certificates to unvaccinated travellers. The Telegraph, 21 August 2026.</li>
         <li>Kyaswekera J. Corruption at Congo-Uganda border as health officials sell fraudulent yellow fever documents. Daily Maverick, 15 October 2025.</li>
+        <li>Abdalla RO and colleagues. The global health challenge of counterfeit vaccination certificates: the case of yellow fever vaccination among travelers departing from Khartoum International Airport in Sudan. Public Health Challenges, 2022;1(4):e45.</li>
         <li>Ministry of Health and Family Welfare, Government of India. Yellow Fever Vaccination, IHR Points of Entry.</li>
         <li>Ugandan news reports on forged yellow fever cards at Entebbe airport, October 2016.</li>
       </ul>
