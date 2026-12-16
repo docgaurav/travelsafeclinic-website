@@ -6,6 +6,7 @@ import { HomePage } from "./pages/HomePage";
 import { UniversityFormsPage } from "./pages/UniversityFormsPage";
 import { YellowFeverPage } from "./pages/YellowFeverPage";
 import { FakeYellowFeverPage } from "./pages/FakeYellowFeverPage";
+import { StudentExchangePage } from "./pages/StudentExchangePage";
 import { AltitudeExpeditionPage } from "./pages/AltitudeExpeditionPage";
 import { HajjUmrahPage } from "./pages/HajjUmrahPage";
 import { AdultVaccinesPage } from "./pages/AdultVaccinesPage";
@@ -54,6 +55,7 @@ export function AppShell() {
           <Route path="/university-immunization-form" element={<UniversityFormsPage />} />
           <Route path="/yellow-fever-card-punjab" element={<YellowFeverPage />} />
           <Route path="/fake-yellow-fever-certificates" element={<FakeYellowFeverPage />} />
+          <Route path="/student-exchange-health-checklist" element={<StudentExchangePage />} />
           <Route path="/ladakh-ebc-altitude" element={<AltitudeExpeditionPage />} />
           <Route path="/hajj-umrah-vaccines" element={<HajjUmrahPage />} />
           <Route path="/shingrix-adult-vaccines" element={<AdultVaccinesPage />} />

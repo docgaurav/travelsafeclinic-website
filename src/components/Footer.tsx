@@ -50,6 +50,11 @@ export function Footer() {
               </Link>
             </li>
             <li>
+              <Link to="/student-exchange-health-checklist" className="hover:text-teal-300 transition-colors">
+                Student Exchange Health Checklist
+              </Link>
+            </li>
+            <li>
               <Link to="/shingrix-adult-vaccines" className="hover:text-teal-300 transition-colors">
                 Adult Vaccines & The Invisible Shield Book
               </Link>
