@@ -86,6 +86,9 @@ export function Navbar() {
                 </Link>
               );
             })}
+            <a href="/media-kit.html" className="transition-colors py-1 hover:text-teal-700">
+              Media Kit
+            </a>
           </nav>
 
           {/* Actions */}
