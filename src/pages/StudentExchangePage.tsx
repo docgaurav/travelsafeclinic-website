@@ -30,7 +30,7 @@ export function StudentExchangePage() {
           <><strong>Routine vaccines:</strong> make sure your childhood and adolescent vaccines are complete. Many host schools and universities ask for proof of measles, mumps and rubella (MMR), chickenpox, tetanus-diphtheria-pertussis (Tdap), hepatitis B and meningococcal vaccines.</>,
           <><strong>Destination vaccines:</strong> depending on where you go, these may include typhoid, hepatitis A, Japanese encephalitis or rabies.</>,
           <><strong>Yellow fever:</strong> some countries in Africa and South America require a yellow fever certificate for entry. In India the vaccine and the official certificate are given only at government-designated centres. See our <TextLink to="/yellow-fever-card-punjab">yellow fever guide for Punjab</TextLink>.</>,
-          <><strong>Forms:</strong> if your host institution sends an immunization form or asks for a TB test, see our <TextLink to="/university-immunization-form">university immunization form guide</TextLink>.</>,
+          <><strong>Forms:</strong> if your host institution sends an immunization form or asks for a TB test, see our <TextLink to="/university-immunization-form">university immunization form guide</TextLink>, and for when to do what, our <TextLink to="/study-abroad-2027-health-paperwork-timeline">month-by-month health paperwork timeline</TextLink>.</>,
         ]}
       />
 

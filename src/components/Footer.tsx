@@ -55,6 +55,11 @@ export function Footer() {
               </Link>
             </li>
             <li>
+              <Link to="/study-abroad-2027-health-paperwork-timeline" className="hover:text-teal-300 transition-colors">
+                Study Abroad 2027: Health Paperwork Timeline
+              </Link>
+            </li>
+            <li>
               <Link to="/shingrix-adult-vaccines" className="hover:text-teal-300 transition-colors">
                 Adult Vaccines & The Invisible Shield Book
               </Link>
