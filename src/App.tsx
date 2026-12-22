@@ -12,6 +12,7 @@ import { AltitudeExpeditionPage } from "./pages/AltitudeExpeditionPage";
 import { HajjUmrahPage } from "./pages/HajjUmrahPage";
 import { AdultVaccinesPage } from "./pages/AdultVaccinesPage";
 import { AdultsOver50VaccinesPage } from "./pages/AdultsOver50VaccinesPage";
+import { MersTravelHealthPage } from "./pages/MersTravelHealthPage";
 import { AboutDoctorPage } from "./pages/AboutDoctorPage";
 import { PrivacyPolicyPage } from "./pages/PrivacyPolicyPage";
 import { RouteSeo } from "./components/RouteSeo";
@@ -63,6 +64,7 @@ export function AppShell() {
           <Route path="/hajj-umrah-vaccines" element={<HajjUmrahPage />} />
           <Route path="/shingrix-adult-vaccines" element={<AdultVaccinesPage />} />
           <Route path="/adults-over-50-vaccine-check-in" element={<AdultsOver50VaccinesPage />} />
+          <Route path="/mers-china-holiday-travel-health-checklist" element={<MersTravelHealthPage />} />
           <Route path="/about-dr-gupta" element={<AboutDoctorPage />} />
           <Route path="/privacy-policy" element={<PrivacyPolicyPage />} />
           <Route path="*" element={<NotFound />} />
